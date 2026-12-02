@@ -1,0 +1,1712 @@
+Repository: https://github.com/henrynkoh/AIagents_starstory
+Files analyzed: 35 text files (excluding 2 binary screenshots)
+
+Directory structure:
+  - .gitignore
+  - README.md
+  - docs/MANUAL.md
+  - docs/QUICKSTART.md
+  - docs/TUTORIAL.md
+  - eldo_browser/channel_publishers.mjs
+  - eldo_browser/eldo_swarm_runner.mjs
+  - episodes/EP-001_intercom-fin-ai-agent/ads/blogger_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/email_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/facebook_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/instagram_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/naver_blog_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/newsletter_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/threads_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/tistory_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/ads/wordpress_ad.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/facebook_post.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/google_blog.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/instagram_carousel.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/naver_band.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/naver_blog.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/threads_post.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/tistory_blog.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/whatsapp_broadcast.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/youtube_long.md
+  - episodes/EP-001_intercom-fin-ai-agent/channels/youtube_shorts.md
+  - episodes/EP-001_intercom-fin-ai-agent/red_team_audit.md
+  - episodes/EP-001_intercom-fin-ai-agent/research_eldo_bundle.json
+  - episodes/EP-001_intercom-fin-ai-agent/screenshots/research/producthunt_agents.png
+  - episodes/EP-001_intercom-fin-ai-agent/screenshots/research/yc_agents.png
+  - episodes/EP-001_intercom-fin-ai-agent/seo_metadata.json
+  - episodes/EP-001_intercom-fin-ai-agent/story.md
+  - orchestrator/swarm_orchestrator.py
+  - swarm/roster.json
+  - templates/MASTER_STORY_TEMPLATE.md
+  - templates/MEDIA_CHANNEL_MATRIX.md
+  - templates/RED_TEAM_AUDIT_PROTOCOL.md
+
+============================================================
+
+================================================
+FILE: .gitignore
+================================================
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env
+
+
+================================================
+FILE: README.md
+================================================
+# AI Agent Success Stories — 20-Agent Swarm & ELDO Browser System
+
+A production-ready media factory that plans, researches, verifies, scripts, red-team audits, and stages **real-world AI Agent Swarm business success stories** across **YouTube + 9 identical media channels**, operated by a **20-AI-Agent Swarm + 1 Human CEO** and powered by **CONNECT AI Browser (ELDO)** (`@CONNECT-AI-LAB`).
+
+---
+
+## 0. Documentation & Guides
+- **Quickstart (5-Minute Setup):** [docs/QUICKSTART.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/docs/QUICKSTART.md)
+- **Operations Manual:** [docs/MANUAL.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/docs/MANUAL.md)
+- **Step-by-Step Tutorial (EP-002+):** [docs/TUTORIAL.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/docs/TUTORIAL.md)
+
+---
+
+## 1. Organization: 1 Human CEO + 20 AI Agents
+
+- **Human CEO (`human-ceo`):** Vision, Gate 1 story approval, ELDO login/2FA confirmations (`task.askHuman()`), and final Gate 3 publish greenlight.
+- **Agent 01 — Chief of Staff & Orchestrator (`01-chief-of-staff`):** Plans each episode sprint, allocates goals/tasks to Agents 02–20, enforces the 3 Audit Gates, and reports readiness to the Human CEO.
+- **Phase 1 — Discovery & Intelligence (Agents 02–05):** `trend-scout`, `case-collector` (ELDO), `fact-verifier`, `case-selector`.
+- **Phase 2 — Analysis & Blueprinting (Agents 06–08):** `business-analyst`, `tech-architect`, `audience-translator` ("What to do & How to do it").
+- **Phase 3 — Storytelling & Core Production (Agents 09–12):** `story-architect`, `youtube-scriptwriter`, `visual-director`, `seo-metadata`.
+- **Phase 4 — Multi-Media Adaptation (Agents 13–17):** `longform-blogger` (Google/Naver/Tistory), `community-publisher` (Band/Facebook), `shortform-social` (Threads/Instagram), `direct-messenger` (WhatsApp), `localization-editor` (EN/KR).
+- **Phase 5 — Adversarial Audit & Browser Execution (Agents 18–19):**
+  - **Agent 18 (`18-red-team-auditor`):** Mandatory critic & devil's advocate. Attacks every draft for public weaknesses, hype, missing how-to steps, and legal/platform risks, then **forces Agents 02–17 to propose Killer Ideas** and adopts the best upgrades before release.
+  - **Agent 19 (`19-eldo-browser-ops`):** Runs CONNECT AI Browser (ELDO) taskSpaces (`cab tile` / `cab wall`) to research and stage drafts across all 10 channel outputs.
+- **Phase 6 — Continuous Optimization (Agent 20):** `analytics-optimizer`.
+
+See full roster in [swarm/roster.json](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/swarm/roster.json).
+
+---
+
+## 2. Standard Templates & Identical Channel Matrix
+
+- **Master Story Format (7-Act Arc):** [templates/MASTER_STORY_TEMPLATE.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/templates/MASTER_STORY_TEMPLATE.md)
+- **Identical 10-Format / 9-Platform Channel Matrix:** [templates/MEDIA_CHANNEL_MATRIX.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/templates/MEDIA_CHANNEL_MATRIX.md)
+  - YouTube Long-Form, YouTube Shorts, Google Blog (Blogger), Naver Blog, Tistory Blog, Naver Band, Facebook, Threads, Instagram, WhatsApp.
+- **Red-Team Audit & Killer-Idea Protocol:** [templates/RED_TEAM_AUDIT_PROTOCOL.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/templates/RED_TEAM_AUDIT_PROTOCOL.md)
+
+---
+
+## 3. Quick Start Commands
+
+### Inspect the 20-Agent Roster
+```bash
+python3 orchestrator/swarm_orchestrator.py roster
+```
+
+### Scaffold a New Episode
+```bash
+python3 orchestrator/swarm_orchestrator.py init --id EP-002 --slug "klarna-ai-swarm"
+```
+
+### Validate an Episode (Templates + 10 Channels + Agent 18 Gate >= 85)
+```bash
+python3 orchestrator/swarm_orchestrator.py validate --episode episodes/EP-001_intercom-fin-ai-agent
+```
+
+### Run CONNECT AI Browser (ELDO) Research or Multi-Channel Staging
+```bash
+# 1. Research global AI Agent stories in ELDO
+CAB_AGENT=case_collector SWARM_MODE=research \
+  EPISODE_DIR="/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent" \
+  node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/eldo_swarm_runner.mjs"
+
+# 2. Stage all 9 media channels in ELDO (pauses with task.askHuman() for login/publish)
+CAB_AGENT=eldo_browser_ops SWARM_MODE=stage_all \
+  EPISODE_DIR="/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent" \
+  node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/eldo_swarm_runner.mjs"
+
+# 3. Watch all parallel AI browser spaces in ELDO Live Wall
+node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs wall
+```
+
+
+================================================
+FILE: docs/MANUAL.md
+================================================
+# Operations Manual — 20-Agent Swarm & ELDO Media Factory
+
+## 1. Governance Model (1 Human CEO + 20 AI Agents)
+The system separates **creative production**, **adversarial auditing**, and **browser execution**:
+
+1. **Human CEO (`human-ceo`):**
+   - Sets strategic focus (industries, regions, monetization goals).
+   - Approves story selection at **Gate 1**.
+   - Handles all sensitive logins, 2FA, and final public publish clicks via ELDO's `task.askHuman()`.
+2. **Agent 01 (`01-chief-of-staff`):**
+   - Decomposes every episode into 6 phases, assigns tasks to Agents 02–20, and blocks progression if any gate fails.
+3. **Agent 18 (`18-red-team-auditor`):**
+   - Mandatory adversarial critic ([templates/RED_TEAM_AUDIT_PROTOCOL.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/templates/RED_TEAM_AUDIT_PROTOCOL.md)).
+   - Scores every episode out of 100 across 5 dimensions (Evidence, Actionability, Hook, Cohesion, Public Risk).
+   - Must issue **Killer-Idea Challenges** and document `[ADOPTED]` upgrades before returning `Status: PASS` (≥ 85/100).
+4. **Agent 19 (`19-eldo-browser-ops`):**
+   - Runs CONNECT AI Browser (ELDO) scripts in isolated `taskSpace`s so logged-in sessions are shared while AI tabs remain in a gold-framed workspace.
+
+---
+
+## 2. Standard Episode Lifecycle (6 Phases)
+
+| Phase | Agents | Gate | Required Artifacts |
+| :--- | :--- | :--- | :--- |
+| **Phase 1: Discovery & Intelligence** | 02, 03, 04, 05 | Gate 1 (Truth & Value ≥ 85) | `research_eldo_bundle.json`, `screenshots/research/*` |
+| **Phase 2: Analysis & Blueprinting** | 06, 07, 08 | Gate 1 | ROI table, Swarm Mermaid diagram, 3-Step Playbook |
+| **Phase 3: Storytelling & Core** | 09, 10, 11, 12 | Gate 2 (Story & Hook ≥ 85) | `story.md`, `seo_metadata.json`, `channels/youtube_*.md` |
+| **Phase 4: Multi-Media Adaptation** | 13, 14, 15, 16, 17 | Gate 3 (Public & Channel ≥ 85) | All 10 `channels/*.md` + 9 `ads/*.md` |
+| **Phase 5: Audit & ELDO Staging** | 18, 19 | Human CEO Greenlight | `red_team_audit.md`, `eldo_staging_report.json` |
+| **Phase 6: Optimization** | 20 | Continuous | Post-publish analytics feedback to Agent 01 & 02 |
+
+---
+
+## 3. ELDO Browser Safety & Operations
+- **Never** close browser tabs automatically; scripts end with `await task.done()`.
+- **Never** let AI type passwords, 2FA codes, or payment info—always pause with `await task.askHuman(reason)`.
+- Use `cab wall` to monitor 2–20+ parallel AI browser spaces simultaneously, or `cab tile` to arrange windows.
+- Use `CAB_SHOW=1` for human-watchable pacing, or `CAB_SHOW=0` for fast execution.
+
+
+================================================
+FILE: docs/QUICKSTART.md
+================================================
+# Quickstart Guide — AI Agent Success Stories Swarm
+
+Get from zero to a validated episode and live ELDO browser staging in **under 5 minutes**.
+
+---
+
+## Prerequisites
+- **Python 3.10+** (`python3 --version`)
+- **Node.js 20+** (`node --version`)
+- **CONNECT AI Browser (ELDO)** installed (`cab status` should report `running`)
+
+---
+
+## Step 1: Inspect the 20-Agent Swarm + Human CEO Roster
+```bash
+python3 orchestrator/swarm_orchestrator.py roster
+```
+
+## Step 2: Validate the Included Episode (`EP-001`)
+```bash
+python3 orchestrator/swarm_orchestrator.py validate --episode episodes/EP-001_intercom-fin-ai-agent
+```
+You should see `VALIDATION PASSED for EP-001_intercom-fin-ai-agent!`.
+
+## Step 3: Run ELDO Browser Research Live
+```bash
+CAB_SHOW=1 CAB_AGENT=case_collector SWARM_MODE=research \
+  EPISODE_DIR="/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent" \
+  node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/eldo_swarm_runner.mjs"
+```
+
+## Step 4: Scaffold Episode 002 (`EP-002`)
+```bash
+python3 orchestrator/swarm_orchestrator.py init --id EP-002 --slug "your-next-ai-swarm-story"
+```
+
+## Step 5: Stage All 9 Media Channels in ELDO
+```bash
+CAB_SHOW=1 CAB_AGENT=eldo_browser_ops SWARM_MODE=stage_all \
+  EPISODE_DIR="/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent" \
+  node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/eldo_swarm_runner.mjs"
+```
+Verify your logins in the open ELDO tabs and click **Done** on the gold banner.
+
+
+================================================
+FILE: docs/TUTORIAL.md
+================================================
+# Step-by-Step Tutorial: Producing Your Next Episode (`EP-002`)
+
+This tutorial walks you through creating, red-team auditing, and staging a complete multi-channel episode from scratch.
+
+---
+
+## Step 1: Scaffold the Episode Workspace
+Run Agent 01's initializer:
+```bash
+python3 orchestrator/swarm_orchestrator.py init --id EP-002 --slug "klarna-ai-swarm"
+```
+This creates `episodes/EP-002_klarna-ai-swarm/` with:
+- `story.md` (7-Act Master Template)
+- `red_team_audit.md` (Agent 18 Gate)
+- `seo_metadata.json`
+- `channels/` (all 10 standardized channel drafts)
+- `screenshots/research/` and `screenshots/channels/`
+
+---
+
+## Step 2: Collect Verified Web Evidence with ELDO (Agent 03)
+Point `eldo_swarm_runner.mjs` at a primary source URL (or use default global directories):
+```bash
+CAB_SHOW=1 CAB_AGENT=case_collector SWARM_MODE=research \
+  TARGET_URL="https://www.klarna.com/international/press/" \
+  EPISODE_DIR="/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-002_klarna-ai-swarm" \
+  node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/eldo_swarm_runner.mjs"
+```
+This saves live screenshots and extracted text into `research_eldo_bundle.json`.
+
+---
+
+## Step 3: Populate `story.md`, `channels/`, and `ads/`
+1. Fill out `story.md` following [templates/MASTER_STORY_TEMPLATE.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/templates/MASTER_STORY_TEMPLATE.md).
+2. Adapt `story.md` into all 10 `channels/*.md` files using [templates/MEDIA_CHANNEL_MATRIX.md](file:///Users/henryoh/AI_Trading/follower_distribution_pack/AI%20Agent%20Success%20Stories/templates/MEDIA_CHANNEL_MATRIX.md).
+3. Create promotional creatives in `ads/` for Facebook, Instagram, Threads, Blogger, Naver Blog, Tistory, WordPress, Newsletter, and Email.
+
+---
+
+## Step 4: Run Agent 18's Red-Team Audit & Validation Gate
+Have Agent 18 attack your draft in `red_team_audit.md`, issue Killer-Idea challenges, adopt at least 2 upgrades, and score ≥ 85/100 (`Status: PASS`). Then run:
+```bash
+python3 orchestrator/swarm_orchestrator.py validate --episode episodes/EP-002_klarna-ai-swarm
+```
+
+---
+
+## Step 5: Stage in ELDO & Publish as Human CEO
+Stage a single channel (e.g., `naver_blog`) or all 9 channels at once:
+```bash
+CAB_SHOW=1 CAB_AGENT=longform_blogger CHANNEL=naver_blog \
+  EPISODE_DIR="/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-002_klarna-ai-swarm" \
+  node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/channel_publishers.mjs"
+```
+Review the draft in ELDO, click **Publish**, and click **Done** on the gold banner.
+
+
+================================================
+FILE: eldo_browser/channel_publishers.mjs
+================================================
+/**
+ * ELDO Single-Channel Draft Stager
+ *
+ * Opens a specific media channel in its own dedicated ELDO taskSpace
+ * (so multiple agents can run in parallel and be viewed with `cab tile` or `cab wall`),
+ * loads the prepared markdown file from the episode's `channels/` folder,
+ * and pauses with `task.askHuman()` before any final public submission.
+ *
+ * Usage:
+ *   CAB_AGENT=longform_blogger CHANNEL=naver_blog EPISODE_DIR="/abs/path/to/EP-001" \
+ *     node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+ *     "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/channel_publishers.mjs"
+ */
+
+const { default: fs } = await import("node:fs");
+const { default: path } = await import("node:path");
+
+const CHANNEL = process.env.CHANNEL || "naver_blog";
+const EPISODE_DIR =
+  process.env.EPISODE_DIR ||
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_real-ai-swarm";
+
+const CHANNEL_MAP = {
+  youtube_long: {
+    url: "https://studio.youtube.com",
+    file: "channels/youtube_long.md",
+    label: "YouTube Studio (Long-Form)",
+  },
+  youtube_shorts: {
+    url: "https://studio.youtube.com",
+    file: "channels/youtube_shorts.md",
+    label: "YouTube Studio (Shorts)",
+  },
+  google_blog: {
+    url: "https://www.blogger.com",
+    file: "channels/google_blog.md",
+    label: "Google Blogger",
+  },
+  naver_blog: {
+    url: "https://blog.naver.com",
+    file: "channels/naver_blog.md",
+    label: "Naver Blog",
+  },
+  tistory_blog: {
+    url: "https://www.tistory.com",
+    file: "channels/tistory_blog.md",
+    label: "Tistory Blog",
+  },
+  naver_band: {
+    url: "https://band.us",
+    file: "channels/naver_band.md",
+    label: "Naver Band",
+  },
+  facebook_post: {
+    url: "https://www.facebook.com",
+    file: "channels/facebook_post.md",
+    label: "Facebook",
+  },
+  threads_post: {
+    url: "https://www.threads.net",
+    file: "channels/threads_post.md",
+    label: "Threads",
+  },
+  instagram_carousel: {
+    url: "https://www.instagram.com",
+    file: "channels/instagram_carousel.md",
+    label: "Instagram",
+  },
+  whatsapp_broadcast: {
+    url: "https://web.whatsapp.com",
+    file: "channels/whatsapp_broadcast.md",
+    label: "WhatsApp Web",
+  },
+};
+
+const cfg = CHANNEL_MAP[CHANNEL];
+if (!cfg) {
+  throw new Error(`Unknown CHANNEL="${CHANNEL}". Valid options: ${Object.keys(CHANNEL_MAP).join(", ")}`);
+}
+
+const contentPath = path.join(EPISODE_DIR, cfg.file);
+if (!fs.existsSync(contentPath)) {
+  throw new Error(`Missing channel content file: ${contentPath}`);
+}
+const draftText = fs.readFileSync(contentPath, "utf8");
+
+const task = await taskSpace(`publish-${CHANNEL}`);
+const existingPages = await task.pages();
+const page = existingPages[0] || (await task.newPage());
+
+await task.plan([
+  `Open ${cfg.label}`,
+  "Confirm login & editor readiness",
+  "Hand off to Human CEO for final review & publish",
+]);
+
+await task.step(`Open ${cfg.label}`);
+await page.goto(cfg.url, { label: `Opening ${cfg.label}` });
+await page.waitForLoadState();
+
+await task.step("Confirm login & editor readiness");
+console.log(
+  JSON.stringify(
+    {
+      channel: CHANNEL,
+      label: cfg.label,
+      contentPath,
+      previewChars: draftText.length,
+      spaceId: task.spaceId,
+    },
+    null,
+    2
+  )
+);
+
+await task.step("Hand off to Human CEO for final review & publish");
+await task.askHuman(
+  `${cfg.label} is open. Draft content (${draftText.length} chars) is ready at ${contentPath}. Review/paste into the composer and click Done when finished.`
+);
+
+await task.done();
+
+
+================================================
+FILE: eldo_browser/eldo_swarm_runner.mjs
+================================================
+/**
+ * ELDO Swarm Browser Runner (CONNECT AI Browser / @CONNECT-AI-LAB)
+ *
+ * Run via:
+ *   CAB_AGENT=case_collector node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f \
+ *     "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/eldo_browser/eldo_swarm_runner.mjs"
+ *
+ * Environment variables:
+ *   EPISODE_DIR   Absolute path to the episode folder (e.g., .../episodes/EP-001_klarna-ai-agents)
+ *   SWARM_MODE    "research" | "verify" | "stage_all" (default: "research")
+ *   TARGET_URL    Optional URL for quick research/clipping
+ */
+
+const { default: fs } = await import("node:fs");
+const { default: path } = await import("node:path");
+
+const EPISODE_DIR =
+  process.env.EPISODE_DIR ||
+  "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_real-ai-swarm";
+const SWARM_MODE = process.env.SWARM_MODE || "research";
+const AGENT_NAME = process.env.CAB_AGENT || "eldo_browser_ops";
+
+const RESEARCH_TARGETS = [
+  {
+    key: "yc_agents",
+    label: "YC AI Agent Companies",
+    url: "https://www.ycombinator.com/companies?tags=AI%20Assistant",
+  },
+  {
+    key: "producthunt_agents",
+    label: "Product Hunt AI Agents",
+    url: "https://www.producthunt.com/search?q=ai%20agent",
+  },
+];
+
+const CHANNEL_URLS = {
+  youtube_studio: "https://studio.youtube.com",
+  google_blog: "https://www.blogger.com",
+  naver_blog: "https://blog.naver.com",
+  tistory_blog: "https://www.tistory.com",
+  naver_band: "https://band.us",
+  facebook: "https://www.facebook.com",
+  threads: "https://www.threads.net",
+  instagram: "https://www.instagram.com",
+  whatsapp: "https://web.whatsapp.com",
+};
+
+function ensureDir(dirPath) {
+  fs.mkdirSync(dirPath, { recursive: true });
+}
+
+async function runResearchSpace() {
+  const spaceName = `${AGENT_NAME}-research`;
+  const task = await taskSpace(spaceName);
+  const shotsDir = path.join(EPISODE_DIR, "screenshots", "research");
+  ensureDir(shotsDir);
+
+  await task.plan([
+    "Open global AI Agent directories",
+    "Capture snapshots and evidence screenshots",
+    "Save research summary for Agent 04 & 05",
+  ]);
+
+  const findings = [];
+  const targets = process.env.TARGET_URL
+    ? [{ key: "custom_target", label: "Custom Target", url: process.env.TARGET_URL }]
+    : RESEARCH_TARGETS;
+
+  await task.step("Open global AI Agent directories");
+  const existingPages = await task.pages();
+  const page = existingPages[0] || (await task.newPage());
+
+  for (const target of targets) {
+    await page.goto(target.url, { label: `Opening ${target.label}` });
+    await page.waitForLoadState();
+    const title = await page.title();
+    const extracted = await page.extract({ maxChars: 4000 });
+    const shotPath = path.join(shotsDir, `${target.key}.png`);
+    await page.screenshot({ path: shotPath });
+
+    const extractedText =
+      typeof extracted === "string"
+        ? extracted
+        : extracted?.text || extracted?.content || JSON.stringify(extracted);
+
+    findings.push({
+      key: target.key,
+      url: target.url,
+      title,
+      screenshot: shotPath,
+      excerpt: String(extractedText).slice(0, 1200),
+      collectedAt: new Date().toISOString(),
+    });
+  }
+
+  await task.step("Capture snapshots and evidence screenshots");
+  const outPath = path.join(EPISODE_DIR, "research_eldo_bundle.json");
+  ensureDir(path.dirname(outPath));
+  fs.writeFileSync(outPath, JSON.stringify({ spaceId: task.spaceId, findings }, null, 2), "utf8");
+
+  await task.step("Save research summary for Agent 04 & 05");
+  console.log(JSON.stringify({ status: "ok", mode: "research", spaceId: task.spaceId, outPath }, null, 2));
+
+  // Always keep the browser window and tabs open for the Human CEO
+  await task.done();
+}
+
+async function runStageAllChannels() {
+  const task = await taskSpace(`${AGENT_NAME}-staging`);
+  const shotsDir = path.join(EPISODE_DIR, "screenshots", "channels");
+  ensureDir(shotsDir);
+
+  const channelEntries = Object.entries(CHANNEL_URLS);
+  await task.plan([
+    "Open all 9 media channel tabs",
+    "Verify login state (ask Human CEO if needed)",
+    "Capture ready-to-publish staging screenshots",
+  ]);
+
+  await task.step("Open all 9 media channel tabs");
+  const stagingReport = [];
+  const initialPages = await task.pages();
+
+  for (let i = 0; i < channelEntries.length; i++) {
+    const [channelKey, url] = channelEntries[i];
+    const page = i === 0 && initialPages[0] ? initialPages[0] : await task.newPage();
+    await page.goto(url, { label: `Opening ${channelKey}` });
+    await page.waitForLoadState();
+    const currentUrl = await page.url();
+    const title = await page.title();
+    stagingReport.push({ channelKey, targetUrl: url, currentUrl, title, page });
+  }
+
+  await task.step("Verify login state (ask Human CEO if needed)");
+  await task.askHuman(
+    "ELDO has opened all 9 media channels (YouTube Studio, Blogger, Naver Blog, Tistory, Band, Facebook, Threads, Instagram, WhatsApp). Please verify you are signed in to each tab, then click Done so ELDO can capture staging screenshots."
+  );
+
+  await task.step("Capture ready-to-publish staging screenshots");
+  for (const item of stagingReport) {
+    const shotPath = path.join(shotsDir, `${item.channelKey}.png`);
+    await item.page.screenshot({ path: shotPath });
+    item.screenshot = shotPath;
+    delete item.page;
+  }
+
+  const reportPath = path.join(EPISODE_DIR, "eldo_staging_report.json");
+  fs.writeFileSync(reportPath, JSON.stringify({ spaceId: task.spaceId, stagingReport }, null, 2), "utf8");
+  console.log(JSON.stringify({ status: "ok", mode: "stage_all", spaceId: task.spaceId, reportPath }, null, 2));
+
+  await task.done();
+}
+
+if (SWARM_MODE === "stage_all") {
+  await runStageAllChannels();
+} else {
+  await runResearchSpace();
+}
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/blogger_ad.md
+================================================
+# [EP-001] Google Blogger Promo Banner & Native Ad
+
+- **Format:** In-article Promo Box + Display Ad Copy (EN)
+- **Headline:** Case Study: How an AI Agent Scaled Near $100M ARR at $0.99/Outcome
+- **Body Copy:**  
+  Discover the real numbers behind Intercom Fin (65–70%+ resolution rate, $7.5M–$9M/year internal savings) and get the **3-Role Minimum Viable AI Swarm** checklist for your own business.
+- **CTA Button:** `Read the Full EP-001 Blueprint →`
+- **Banner Dimensions:** `728×90` Leaderboard & `300×250` Sidebar Card
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/email_ad.md
+================================================
+# [EP-001] Email Campaign / Direct Outreach Ad
+
+- **Subject Line A:** How a $0.99 AI Agent scaled near $100M ARR (EP-001)
+- **Subject Line B:** [Playbook] Copy Intercom's 4-stage AI Agent workflow this weekend
+- **Preview Text:** 65–70%+ resolution rate, $7.5M–$9M saved, and the 3-step starter blueprint.
+- **Email Body:**  
+  Hi {{first_name}},  
+
+  If you're looking for **what to do** and **how to do it** with AI Agents in your own business, don't start with a $20/month chatbot wrapper.  
+
+  In **Episode 001 of AI Agent Success Stories**, we dissect how **Intercom Fin** scaled near **$100M ARR** by charging **~$0.99 per resolved problem**:  
+  - **Why single prompts failed** (hallucinations + no API actions)  
+  - **The 4-role workflow** (Triage → Policy → API Action → Guardrail + Human Escalation)  
+  - **Your 3-step weekend playbook** to deploy a Router + Worker + Auditor in your own ops  
+
+  👉 **[Watch the 10-Minute Episode & Grab the Blueprint]**  
+
+  To your next AI breakthrough,  
+  **AI Agent Success Stories**
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/facebook_ad.md
+================================================
+# [EP-001] Facebook Ad Creative
+
+- **Campaign Objective:** Traffic / Video Views -> YouTube EP-001 & Blog Blueprint
+- **Target Audience:** Startup founders, SMB owners, SaaS operators, AI automation enthusiasts
+- **Primary Text:**  
+  Stop paying for "AI seats" that sit idle.  
+  Intercom's **Fin AI Agent** flipped SaaS upside down: they charge **~$0.99 only when a customer's problem is actually resolved**—and scaled near **$100M ARR** while saving **$7.5M–$9M/year** internally.  
+  In **EP-001 of AI Agent Success Stories**, we break down the exact 4-agent workflow (Triage → Policy → API Action → Guardrail + Human Escape Hatch) and how you can copy the 3-role starter model for your own business this weekend.
+- **Headline:** How a $0.99 AI Agent Scaled Near $100M ARR
+- **Description:** Full breakdown + free 3-Agent Starter Playbook.
+- **CTA Button:** `Watch More` / `Learn More`
+- **Visual Spec:** 1:1 or 4:5 split card — Left: `"$20/mo Seat"` (crossed out) | Right: `"$0.99 / Solved Problem -> ~$100M ARR"`.
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/instagram_ad.md
+================================================
+# [EP-001] Instagram Ad Creative (Feed & Reels)
+
+- **Placement:** Instagram Reels (9:16) & Carousel Ad (4:5)
+- **On-Screen Hook (0–3 sec):** *"This AI Agent charges $0.99 per solved problem—and scaled near $100M ARR."*
+- **Primary Caption:**  
+  Want to know **what** to automate and **how** to build AI Agents for your business? 🚀  
+  Intercom's Fin AI Agent didn't use one giant prompt. They split the job into **Triage, Policy Lookup, API Action, and a Guardrail Auditor**—hitting **65–70%+ resolution** with a 1-click human handoff.  
+  Tap **Learn More** to watch Episode 1 and grab the 3-Agent Starter Blueprint!
+- **Headline:** Copy the $0.99 AI Agent Model
+- **CTA Button:** `Watch More`
+- **Hashtags:** `#AIAgents #AIAgentSuccessStories #AIAutomation #BusinessGrowth`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/naver_blog_ad.md
+================================================
+# [EP-001] 네이버 블로그 광고 / 파워링크 & 배너 카피 (Naver Blog Ad)
+
+- **캠페인 유형:** 네이버 검색광고(파워링크) + 블로그 상단/하단 프로모션 배너
+- **제목 (15자 내외):** 연 1억 달러 AI 에이전트 비결
+- **설명문 (45자 내외):** 건당 $0.99 성과 과금으로 성공한 Intercom Fin 사례와 3단계 내 사업 적용법 공개!
+- **블로그 내 네이티브 배너 카피:**  
+  > 💡 **[무료 공개] AI 에이전트 실전 성공사례 1화 (EP-001)**  
+  > 단일 챗봇이 아닌 **분류·검색·실행·검증 멀티 에이전트**로 해결률 65~70%+ 달성!  
+  > 👉 [유튜브 본편 & 3단계 실전 체크리스트 바로 보기]
+- **타겟 키워드:** `AI에이전트`, `AI자동화`, `AI비즈니스모델`, `1인기업AI`, `업무자동화`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/newsletter_ad.md
+================================================
+# [EP-001] Newsletter Sponsorship / Promo Block
+
+- **Placement:** Mid-issue Newsletter Sponsor Slot (120–150 words)
+- **Header:** **Presented by AI Agent Success Stories — Episode 001**
+- **Body Copy:**  
+  Most companies still sell AI by the seat. **Intercom Fin** charged **~$0.99 only when a customer's problem was resolved**—and scaled near **$100M ARR** while saving **$7.5M–$9M/year** internally.  
+  How did they hit **65–70%+ resolution** without hallucinating refund policies? They split the workflow into **Triage, Policy Retrieval, API Action, and a Guardrail Auditor** (plus a 1-click human handoff).  
+  Want to copy this 3-role pattern for your own business?
+- **CTA Link:** `[Watch EP-001 & Download the 3-Step Playbook →]`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/threads_ad.md
+================================================
+# [EP-001] Threads Ad / Sponsored Post
+
+- **Format:** Native conversational ad post (≤ 500 chars)
+- **Ad Copy:**  
+  Most AI tools sell subscriptions. Intercom charged **~$0.99 per solved customer problem** and scaled Fin near **$100M ARR**.  
+  The secret? Splitting 1 prompt into **Router + Worker + Guardrail Auditor** (with a human escape hatch).  
+  We broke down the exact architecture and how *you* can copy it in EP-001 of AI Agent Success Stories. 👇  
+  [Link to YouTube / Blog Blueprint]
+- **CTA:** `Read Blueprint`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/tistory_ad.md
+================================================
+# [EP-001] 티스토리 블로그 광고 / 프로모션 카드 (Tistory Ad)
+
+- **Format:** Tistory 사이드바 / 본문 하단 CTA 카드 (KR)
+- **Headline:** [EP-001] 단돈 $0.99 성과 과금으로 $100M ARR에 육박한 AI 에이전트 아키텍처
+- **Subcopy:**  
+  단일 프롬프트의 환각을 없애고 해결률 65~70%+를 만든 **Router → Worker → Guardrail** 분리 구조와 토큰 비용 절감 노하우를 지금 확인하세요.
+- **CTA Button:** `유튜브 영상 & 전체 설계도 보기`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/ads/wordpress_ad.md
+================================================
+# [EP-001] WordPress Sponsored Post & Banner Ad
+
+- **Format:** WordPress Hero Banner + Sticky CTA Bar + Sponsored Post Snippet
+- **Headline:** How Intercom Built a ~$100M ARR AI Agent Business ($0.99 Per Solved Problem)
+- **Subheadline:** Stop guessing how to use AI Agents. See the verified numbers, 4-stage architecture, and weekend starter playbook from EP-001.
+- **Sticky Bar Copy:** `🚀 New Case Study: Copy the $0.99 AI Agent Business Model →`
+- **Button Text:** `Watch EP-001 & Get Playbook`
+- **SEO Focus Keyword:** `AI Agent business case study`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/facebook_post.md
+================================================
+# [EP-001] Facebook Post
+
+Most AI startups fail because they sell "access to AI" instead of **solved outcomes**.
+
+Intercom flipped the script with **Fin AI Agent**:
+- They charged **~$0.99 only when a customer's issue was actually resolved**.
+- Resolution rates scaled from ~25% to **65–70%+**.
+- Fin scaled near **$100M ARR**—and saved Intercom **$7.5M–$9M/year** internally.
+
+The secret isn't one giant prompt. It's splitting the workflow into **Triage, Policy Retrieval, API Action, and a Guardrail Auditor**—with a seamless human handoff for complex cases.
+
+👉 Full breakdown + 3-step playbook for your business: [YouTube / Blog Link]
+
+**Question:** Which bottleneck in your business would you automate first if you only paid per completed outcome?
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/google_blog.md
+================================================
+# [EP-001] Google Blog (Blogger) — Global English Edition
+
+## How Intercom Scaled an AI Agent Near $100M ARR at $0.99 Per Outcome
+
+Most AI tools sell subscriptions. **Intercom Fin** proved something far more powerful for entrepreneurs: **outcome-based AI Agent pricing**.
+
+By charging roughly **$0.99 per successfully resolved conversation**, Intercom aligned its revenue directly with verified labor replacement—scaling Fin near **$100M ARR** (roughly half of its total revenue) while saving **$7.5M–$9M annually** in internal support costs.
+
+### Why a Multi-Step Agent Workflow Beats a Single Prompt
+1. **Triage & Intent Agent:** Identifies urgency and account tier.
+2. **Knowledge & Policy Agent:** Retrieves exact, cited help-center policies.
+3. **Action & Tool Agent:** Executes real API lookups (orders, billing, resets).
+4. **Guardrail & Escalation Agent:** Verifies policy compliance and routes edge cases to a human.
+
+### How to Apply This to Your Business This Weekend
+- **Define 1 Measurable Outcome:** e.g., qualified lead booked, invoice reconciled, or ticket resolved.
+- **Separate Worker from Auditor:** Never let the same prompt generate an answer and approve it.
+- **Keep a Human Escape Hatch:** Resolution rates hit 65–70%+ when paired with frictionless human handoff for complex 30% cases.
+
+*Episode EP-001 | AI Agent Success Stories*
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/instagram_carousel.md
+================================================
+# [EP-001] Instagram Carousel + Caption
+
+## Carousel Slides (9 Slides)
+- **Slide 1 (Cover):** How an AI Agent Scaled Near $100M ARR Charging **$0.99 Per Solved Problem**
+- **Slide 2 (The Old Problem):** Why 90% of chatbots frustrate customers (rigid scripts + 1-prompt hallucinations)
+- **Slide 3 (The Pricing Shift):** Seat-based SaaS -> **Outcome-Based Pricing ($0.99/resolution)**
+- **Slide 4 (The Agent Workflow):** Triage Agent -> Knowledge Agent -> API Action Agent -> Guardrail Auditor
+- **Slide 5 (Verified Results):** 65–70%+ resolution rate | $7.5M–$9M/yr internal savings | ~$100M ARR
+- **Slide 6 (The Trap to Avoid):** Never block humans! 100% deflection hurts retention—keep a seamless human handoff.
+- **Slide 7 (How You Can Copy This):** 1. Pick 1 measurable outcome. 2. Split Worker & Auditor. 3. Set Human Gate.
+- **Slide 8 (Who This Works For):** E-commerce, SaaS, Agencies, Local SMBs.
+- **Slide 9 (CTA):** Save this post & watch EP-001 on YouTube (Link in Bio).
+
+## Caption
+Stop selling "AI access." Start delivering **solved outcomes**. 🚀  
+In Episode 1 of *AI Agent Success Stories*, we break down how Intercom's Fin scaled near $100M ARR at ~$0.99 per resolved conversation—and the exact 3-role workflow you can copy for your own business.  
+Save this carousel for your next automation sprint!  
+#AIAgentSuccessStories #AIAgents #AIAutomation #SaaS #Entrepreneurship
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/naver_band.md
+================================================
+# [EP-001] 네이버 밴드 (Naver Band)
+
+📌 **[EP-001] AI로 연 매출 1,300억 원($100M) 만든 비결: "해결된 1건당 $0.99만 받습니다"**
+
+대표님·실무자 여러분! 요즘 AI 도입 고민 많으시죠?  
+Intercom이라는 회사는 AI 에이전트(Fin)를 도입하면서 **월 구독료 대신 "문제를 진짜 해결했을 때만 $0.99"**를 받는 모델로 연 매출 1억 달러에 육박하는 성과를 냈습니다.
+
+💡 **오늘의 핵심 3줄**
+1. 단일 프롬프트 대신 **분류 → 검색 → 실행 → 검증(감시)** 역할 분담
+2. 해결률 **65~70%+** 달성, 자체 운영비도 **연 750만~900만 달러** 절감
+3. 단, 복잡한 30%는 **사람에게 매끄럽게 넘기는 구조**가 핵심!
+
+🎥 **유튜브 본편 & 블로그 요약 보기:** [링크 삽입]
+
+💬 **밴드 멤버분들께 질문!**  
+여러분 업종에서 "1건 해결될 때마다 $0.99를 내고서라도 맡기고 싶은 반복 업무" 1가지는 무엇인가요? 댓글로 남겨주세요!
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/naver_blog.md
+================================================
+# [EP-001] 네이버 블로그 (Naver Blog)
+
+## 단돈 $0.99 성과 과금으로 연 매출 1억 달러에 육박한 AI 에이전트 비결 (Intercom Fin)
+
+안녕하세요, **AI Agent Success Stories** 1화입니다!  
+"AI 챗봇을 만들었는데 왜 고객들이 돈을 안 낼까?" 고민 중이시라면 오늘 사례를 꼭 끝까지 보세요.
+
+### 1. 한눈에 보는 핵심 성과 (검증된 데이터)
+- **요금 모델:** 월 정액제가 아닌 **해결된 상담 1건당 $0.99** (성과 기반 과금)
+- **매출 규모:** 출시 후 **연간 반복 매출(ARR) 약 1억 달러($100M)** 육박
+- **해결률:** 초기 ~25%에서 **65~70%+** 수준으로 상승
+- **내부 절감:** Intercom 자체 고객지원에서도 **연간 750만~900만 달러** 비용 절감
+
+### 2. 왜 단일 ChatGPT 프롬프트로는 안 됐을까?
+단일 프롬프트는 환불 규정을 지어내거나(환각), 실제 주문 API를 조회하지 못합니다.  
+Fin은 **역할이 나뉜 다중 에이전트 파이프라인**으로 작동합니다:
+1. **분류 에이전트:** 고객 의도와 긴급도 파악
+2. **정책 검색 에이전트:** 검증된 공식 문서에서만 근거 추출
+3. **실행(API) 에이전트:** 실제 주문·결제 상태 조회
+4. **검증/에스컬레이션 에이전트:** 규정 위반 여부 체크 후 애매하면 즉시 **사람 상담원에게 연결**
+
+### 3. 내 사업에 바로 적용하는 3단계
+1. **"AI 사용료"가 아니라 "해결된 결과"로 기준을 잡으세요.**
+2. **최소 3개 역할(분류기 + 실행기 + 감시자)로 쪼개세요.**
+3. **100% AI 자동화 집착을 버리고 '사람 연결 버튼'을 설계하세요.**
+
+👉 유튜브 본편 영상과 전체 설계도는 프로필 링크에서 확인하세요!  
+#AI에이전트 #AI비즈니스 #인터콤Fin #AI자동화 #1인기업 #AI성공사례
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/threads_post.md
+================================================
+# [EP-001] Threads Chain
+
+**Post 1/5:**  
+Intercom's AI Agent "Fin" scaled near $100M ARR by breaking SaaS's biggest rule.  
+They didn't charge per seat. They charged **~$0.99 per solved problem**. 🧵
+
+**Post 2/5:**  
+Why did normal chatbots fail?  
+One prompt can't reliably read messy intent, check live order APIs, verify refund policy, AND audit itself for hallucinations.
+
+**Post 3/5:**  
+Fin splits the job across specialized steps:  
+1. Triage & Intent  
+2. Policy Retrieval  
+3. Action / API Tooling  
+4. Guardrail Check -> or instant Human Escalation
+
+**Post 4/5:**  
+The verified numbers:  
+• Resolution rate: ~25% -> 65–70%+  
+• Internal savings: $7.5M–$9M/year  
+• Revenue: Near $100M ARR (~50% of Intercom's total revenue)
+
+**Post 5/5:**  
+How to copy this for your business this weekend:  
+1. Measure outcomes, not tokens  
+2. Separate Worker from Auditor  
+3. Keep a 1-click Human Escape Hatch  
+
+Full blueprint & YouTube episode: [Link] #AIAgents #AIAgentSuccessStories
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/tistory_blog.md
+================================================
+# [EP-001] 티스토리 블로그 (Tistory Blog)
+
+## [EP-001] AI 에이전트 수익화 심층 분석: Intercom Fin의 $0.99 성과 과금 모델과 아키텍처
+
+SaaS의 전통적인 '좌석당 과금(Seat-based Pricing)'이 AI 시대에 어떻게 무너지고 있는지 보여주는 대표 사례가 **Intercom Fin**입니다.
+
+### 1. 비즈니스 모델 및 ROI 요약
+| 지표 | 초기 / 기존 | Fin 도입 및 고도화 이후 |
+| :--- | :--- | :--- |
+| 과금 방식 | 좌석(Seat) 기반 정액제 | **해결 건당 ~$0.99** (Outcome-based) |
+| 해결률 | ~25% | **65~70%+** (최적화 환경 80%+) |
+| 사업 성과 | 신규 AI 라인업 | **약 $100M ARR** 육박 (전체 매출의 약 절반) |
+| 내부 비용 절감 | 수동 상담 인건비 | **연 $7.5M ~ $9M 절감** |
+
+### 2. 실전 아키텍처 교훈: Worker와 Guardrail의 분리
+- **Retrieval + Tool Execution + Policy Guardrail**을 한 프롬프트에 몰아넣지 않고 단계별로 분리해야 합니다.
+- 특히 **토큰 비용 폭증(Token Spend)** 리스크를 막기 위해 단순 문의는 경량 모델이, 고난도 API 연동은 상위 모델이 처리하도록 라우팅하는 것이 핵심입니다.
+
+### 3. 솔로 프리너·중소기업 적용 전략
+엔지니어 500명이 없어도 **Router(분류) → Worker(실행) → Auditor(검증) + Human Gate(최종 승인)** 4단계 구조만 갖추면 고객 응대, 리드 검증, 정산 자동화에 동일한 패턴을 적용할 수 있습니다.
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/whatsapp_broadcast.md
+================================================
+# [EP-001] WhatsApp Broadcast / Channel Brief
+
+🚀 *AI Agent Success Stories — EP-001*
+
+*How Intercom Built a ~$100M ARR AI Agent at $0.99/Outcome*
+
+• *Model:* Charges ~$0.99 *only* when an issue is resolved (no seat fees).  
+• *Impact:* 65–70%+ resolution rate & $7.5M–$9M/yr internal savings.  
+• *Your Takeaway:* Split your AI into *Router + Worker + Auditor*, and always keep a 1-click human handoff.
+
+▶ Watch the 10-min breakdown & copy the blueprint: [YouTube Link]
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/youtube_long.md
+================================================
+# [EP-001] YouTube Long-Form Script (8–11 Min)
+
+**Title A:** How Intercom Built a ~$100M ARR AI Agent Business ($0.99 Per Solved Problem)
+**Title B:** Stop Selling AI Seats: The $0.99 AI Agent Business Model Anyone Can Copy
+
+## 0:00 – 0:15 | Cold Hook (Killer Idea #1 Adopted)
+[VISUAL: "$0.99 / Solved Problem" -> "$100M ARR" kinetic typography]
+"What if instead of charging $20 a month for software, you only got paid **$0.99**—and *only* when your AI Agent actually solved a customer's problem? That exact model took Intercom's Fin AI Agent to nearly **$100 million in annual recurring revenue**."
+
+## 0:15 – 2:00 | The Problem & Why Single Prompts Fail
+- Traditional chatbots broke on anything outside a rigid script.
+- A single ChatGPT prompt hallucinates refund policies and can't check live orders.
+
+## 2:00 – 4:30 | Inside the Multi-Agent Workflow
+[VISUAL: 4-Stage Diagram — Triage -> Knowledge/Policy -> Action/API -> Guardrail/Human]
+- Explain each of the 4 specialized roles and why separation of duties (Worker vs. Guardrail Auditor) is the secret to 65–70%+ resolution rates.
+
+## 4:30 – 6:30 | Verified Numbers
+- Resolution rate climbed from ~25% at launch to **65–70%+** (up to 80%+ in tuned setups).
+- Internally, Intercom saved **$7.5M–$9M per year** using its own agent.
+
+## 6:30 – 9:30 | How YOU Can Copy This Today (3-Step Playbook)
+1. Measure/price by **Outcome**, not tokens.
+2. Build the **3-Role Minimum Viable Swarm** (Router + Worker + Auditor).
+3. Design the **Human Escape Hatch** first so customers never feel trapped.
+
+## 9:30 – 10:30 | Honest Risks & CTA
+- Token cost spikes, stale docs, and over-deflection backlash.
+- "Grab the written blueprint on our Blog (links below) and tell me in the comments: what 1 workflow in your business would you pay $0.99 per solved task for?"
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/channels/youtube_shorts.md
+================================================
+# [EP-001] YouTube Shorts Scripts (2 Variants)
+
+## Short 1: The $0.99 Business Model (45 sec)
+- **0:00–0:03 (Hook):** "This AI Agent charges $0.99 per problem—and it's making nearly $100M a year."
+- **0:03–0:20 (Value):** "Intercom stopped selling boring chatbot seats. Their Fin AI Agent splits work into Triage, Policy Lookup, API Action, and a Guardrail Auditor—resolving 65 to 70%+ of customer issues."
+- **0:20–0:40 (How-To):** "If you're building with AI Agents, copy this rule: don't charge for 'AI access.' Charge for a finished outcome, and always keep a 1-click human handoff."
+- **0:40–0:45 (CTA):** "Full 10-minute breakdown on our channel—subscribe for Episode 2!"
+
+## Short 2: Why 1-Prompt AI Fails in Business (45 sec)
+- **0:00–0:03 (Hook):** "Why does a single ChatGPT prompt fail in real customer support?"
+- **0:03–0:35 (Value):** "Because one prompt cannot reliably read intent, verify company policy, call an order API, and audit itself for hallucinations. Real businesses split those into specialized agents—and Intercom saved $7.5M to $9M internally doing it."
+- **0:35–0:45 (CTA):** "Want the 3-agent starter blueprint? Check the pinned link!"
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/red_team_audit.md
+================================================
+# Red-Team Audit Report — EP-001 (Agent 18)
+
+## Weakest Points Found
+1. **Credibility Risk (Act 1 & 4):** Calling Fin a "100% autonomous 20-agent swarm" would be attacked by engineers as marketing hype—Intercom's public docs describe multi-step agentic workflows, retrieval, and guardrails rather than 20 separate chatbots.
+2. **Actionability Gap (Act 5):** Small business owners watching YouTube might think, "Great for Intercom, they have 500 engineers—how do *I* start with $0 budget?"
+3. **Hook Vulnerability (YouTube 0:00–0:15):** Starting with "Intercom is a SaaS company..." is too slow and loses viewers in 10 seconds.
+
+## Killer-Idea Challenges Issued
+- **To Agent 07 (`tech-architect`):** Strip out hype. Show the exact 4-role functional pipeline (Triage -> Retrieval -> Action -> Guardrail/Human) and clarify what a solo founder can replicate in 1 weekend.
+- **To Agent 10 (`youtube-scriptwriter`):** Open with the **$0.99 outcome-pricing shock** in the first 10 seconds instead of company history.
+- **To Agent 15 (`shortform-social`):** Add a "Why 100% AI Deflection Fails" warning slide so founders don't blindly fire support staff.
+
+## Killer Ideas Proposed & Adopted
+- **[ADOPTED] Killer Idea #1 (from Agent 10):** Lead every channel with the **"Outcome-Based Pricing ($0.99 per solved problem)"** angle—this immediately hooks entrepreneurs looking for a *business model*, not just a tech demo.
+- **[ADOPTED] Killer Idea #2 (from Agent 08):** Include the **"3-Role Minimum Viable Swarm (Router + Worker + Auditor)"** in Act 5 so a non-technical SMB owner can copy the pattern using no-code tools or ELDO browser agents.
+- **[ADOPTED] Killer Idea #3 (from Agent 04):** Explicitly add the **"Human Escape Hatch"** lesson in Act 5 & Act 6 to prevent over-deflection backlash.
+
+## Final Gate Decision
+- **Evidence & Credibility:** 23 / 25
+- **Actionability ("What & How"):** 23 / 25
+- **Hook & Retention Power:** 18 / 20
+- **Multi-Channel Cohesion:** 14 / 15
+- **Public Risk & Compliance:** 13 / 15
+- **Score:** 91 / 100
+- **Status:** `PASS`
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/research_eldo_bundle.json
+================================================
+{
+  "spaceId": 1,
+  "findings": [
+    {
+      "key": "yc_agents",
+      "url": "https://www.ycombinator.com/companies?tags=AI%20Assistant",
+      "title": "The YC Startup Directory | Y Combinator",
+      "screenshot": "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent/screenshots/research/yc_agents.png",
+      "excerpt": "{\"description\":\"A list of companies YC has funded across many verticals including hardware, edtech, biotech, healthcare, developer tools, consumer and enterprise, to name a few.\",\"headings\":[{\"level\":4,\"text\":\"Batch\"},{\"level\":4,\"text\":\"Industry\"},{\"level\":4,\"text\":\"HQ Region\"},{\"level\":4,\"text\":\"Company Size\"},{\"level\":4,\"text\":\"Primary Partner\"}],\"lang\":\"en\",\"links\":[{\"href\":\"https://www.ycombinator.com/companies?tags=AI%20Assistant#\",\"text\":\"See all options\"}],\"markdown\":\"Sort by\\nDefault\\nLaunch Date\\n💎 Top Companies\\nIs Hiring\\nNonprofit\\n\\n#### Batch\\n\\nAll batches\\nSummer 2027\\nWinter 2027\\nFall 2026\\nSummer 2026\\nSpring 2026\\nWinter 2026\\nFall 2025\\nSee all options\\n\\n#### Industry\\n\\nAll industries\\nB2B\\nFintech\\nConsumer\\nIndustrials\\nHealthcare\\nEducation\\nReal Estate and Construction\\nSee all options\\n\\n#### HQ Region\\n\\nAnywhere\\nAmerica / Canada\\nRemote\\nEurope\\nSouth Asia\\nLatin America\\nSoutheast Asia\\nMiddle East and North Africa\\nAfrica\\nEast Asia\\nOceania\\n\\n#### Company Size\\n\\n1 - 1,000+\\n\\n#### Primary Partner\\n\\nAll GPs\\nJared\\nGustaf\\nBrad\\nAaron\\nNicolas\\nDiana\\nHarj\\nSee all options\\nPublic Application Video\\nPublic Demo Day Video\\nHas Application Answers",
+      "collectedAt": "2026-12-02T14:18:42.968Z"
+    },
+    {
+      "key": "producthunt_agents",
+      "url": "https://www.producthunt.com/search?q=ai%20agent",
+      "title": "Product Hunt – The best new products in tech.",
+      "screenshot": "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent/screenshots/research/producthunt_agents.png",
+      "excerpt": "{\"description\":\"Product Hunt is a curation of the best new products, every day. Discover the latest mobile apps, websites, and technology products that everyone's talking about.\",\"headings\":[],\"lang\":\"en\",\"links\":[{\"href\":\"https://www.producthunt.com/search?q=ai+agent&page=1\",\"text\":\"1\"},{\"href\":\"https://www.producthunt.com/search?q=ai+agent&page=2\",\"text\":\"2\"},{\"href\":\"https://www.producthunt.com/search?q=ai+agent&page=3\",\"text\":\"3\"}],\"markdown\":\"/ai\\nAccess ChatGPT anywhere you type '/ai'\\n2 reviews\\nNaoma AI Demo Agent\\nThe first video agent that runs conversational product demos\\n6 reviews\\nSider: AI Research Agent & Extension\\nDeep Research Agent & AI Research Browser Extension\\n25 reviews\\nAI by WiziShop\\nThe first Artificial Intelligence for ecommerce!\\nAI Agent Platform by CometChat\\nAI Copilot for your website/app. Free for first 500 teams.\\n2 reviews\\nFuseBase\\nInternal and external workspaces powered by AI agents\\n63 reviews\\nPeakflo AI\\nAgentic workflows that automate complex ops\\n1 review\\nSemos.ai Manager Agents\\nAI agents purpose-built for managers\\nagent.ai\\nThe only professional network for AI agents\\n1 review\\nNotion\\nThe all-in-one workspace\\n1.4K reviews\\nFirst\\",
+      "collectedAt": "2026-12-02T14:18:46.417Z"
+    }
+  ]
+}
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/seo_metadata.json
+================================================
+{
+  "episode_id": "EP-001",
+  "title_en": "How Intercom Built a ~$100M ARR AI Agent Business Charging $0.99 Per Solved Problem",
+  "title_kr": "단돈 $0.99 성과 과금으로 연 매출 1억 달러에 육박한 AI 에이전트 비즈니스 모델 (Intercom Fin)",
+  "keywords_en": ["AI Agent business model", "AI Agents Swarm", "Intercom Fin case study", "outcome-based AI pricing", "AI automation for business"],
+  "keywords_kr": ["AI 에이전트 비즈니스", "AI 에이전트 성공사례", "인터콤 Fin", "AI 자동화 수익화", "AI 브라우저 자동화"],
+  "hashtags": ["#AIAgentSuccessStories", "#AIAgents", "#AIAutomation", "#SaaS", "#AIBusiness"]
+}
+
+
+================================================
+FILE: episodes/EP-001_intercom-fin-ai-agent/story.md
+================================================
+# EP-001: How Intercom's Multi-Agent "Fin" Scaled Near $100M ARR at $0.99 Per Resolved Problem
+
+## 0. Episode Metadata Card
+- **Episode ID:** `EP-001`
+- **Title (EN):** How Intercom Built a $100M ARR AI Agent Business (And How You Can Copy the Model)
+- **Title (KR):** 단돈 $0.99 성과 과금으로 연 매출 1억 달러에 육박한 AI 에이전트 비즈니스 모델 해부 (Intercom Fin 사례)
+- **Company / Founder / Project:** Intercom (Fin AI Agent)
+- **Country / Region:** Global (HQ: San Francisco / Dublin)
+- **Industry / Sector:** B2B SaaS / Customer Operations & Support
+- **Swarm Size & Stack:** Multi-step Agentic Workflow (Retrieval + Reasoning + Policy Check + Tool Execution + Human Escalation)
+- **Selection Score (Agent 05):** `92 / 100`
+- **Red-Team Audit Score (Agent 18):** `91 / 100` (Passed after Killer-Idea Upgrade Loop)
+- **Primary Sources (Verified by Agent 04):**
+  1. [Enterprise DNA — Intercom Fin Revenue & Resolution Analysis](https://www.enterprisedna.co/) — Fin scaled near $100M ARR, ~$0.99/resolved conversation outcome-based pricing, 65–70%+ resolution rates.
+  2. [Stripe — AI Agent Monetization & Intercom Case](https://stripe.com/) — Multi-step workflows, automated troubleshooting, contextual resolution.
+  3. [CreateWith — Intercom Internal Savings Disclosure](https://www.createwith.com/) — $7.5M–$9M annual internal support savings.
+
+---
+
+## Act 1: The Hook & The Impossible Problem (0:00 – 0:45)
+- **The Hook:** Most AI startups charge $20/month for a wrapper and struggle to keep customers. Intercom flipped SaaS upside down: they launched **Fin**, an AI Agent that charges **$0.99 only when it actually solves a customer's problem**—and it scaled near **$100M in Annual Recurring Revenue (ARR)**, accounting for roughly half of Intercom's total revenue.
+- **The Old Bottleneck:** Traditional SaaS support chatbots were rigid decision trees. Customers hated them, clicked "talk to human" immediately, and support teams drowned in repetitive tickets.
+
+## Act 2: Why Normal Automation / Single-Prompt AI Failed (0:45 – 2:00)
+- A single ChatGPT prompt plugged into a help center hallucinates refund policies, leaks wrong pricing, and cannot *execute* actions (checking order status, triggering a reset, or escalating edge cases).
+- Real customer operations require **multi-step judgment**: reading messy user intent, retrieving verified policy docs, running backend API checks, verifying tone/policy compliance, and knowing when to hand off to a human.
+
+## Act 3: Meet the AI Agent Swarm (2:00 – 4:30)
+```mermaid
+flowchart LR
+    U["Customer Inquiry"] --> A1["1. Triage & Intent Agent"]
+    A1 --> A2["2. Knowledge & Policy Retrieval Agent"]
+    A2 --> A3["3. Action & API Tool Agent"]
+    A3 --> A4["4. Guardrail & Verification Agent"]
+    A4 -->|Resolved| R["Verified Answer ($0.99 Outcome)"]
+    A4 -->|Low Confidence / Edge Case| H["Seamless Human Escalation"]
+```
+
+| Agent Role | Responsibility | Tools / Context | Handoff Trigger |
+| :--- | :--- | :--- | :--- |
+| **Triage & Intent Agent** | Classifies urgency, language, and account tier | Conversation history, CRM | Clear intent extracted |
+| **Knowledge & Policy Agent** | Retrieves exact help-center & policy passages | Vector DB + live docs | Relevant citations found |
+| **Action & Tool Agent** | Checks order/billing status or executes workflow | REST APIs / Webhooks | Action result returned |
+| **Guardrail & Escalation Agent** | Checks hallucination & policy compliance | Confidence threshold | Pass -> Send; Fail -> Human |
+
+## Act 4: Real Numbers & Business Impact (4:30 – 6:30)
+| Metric | Before / Launch | After AI Agent Workflow | Source / Note |
+| :--- | :--- | :--- | :--- |
+| **Resolution Rate** | ~25% at initial launch | **65–70%+** (up to 80%+ in tuned setups) | Verified public disclosures |
+| **Pricing Model** | Seat-based SaaS | **$0.99 per resolved conversation** | Outcome-aligned pricing |
+| **ARR Scale** | New product line | **Near $100M ARR** (~50% of total revenue) | Enterprise DNA / Industry reports |
+| **Internal Savings** | Manual support overhead | **$7.5M – $9M / year** | Intercom internal operations |
+
+## Act 5: What to Do & How to Do It for YOUR Business (6:30 – 9:30)
+1. **Step 1 — Price or Measure by Outcome, Not "AI Usage":** Whether you build for clients or run an internal team, measure *completed outcomes* (resolved tickets, qualified leads, invoices processed), not tokens generated.
+2. **Step 2 — Split Into 3 Minimum Agents (Router + Worker + Auditor):** Never let one prompt both *answer* and *approve*. Always put a lightweight Guardrail/Auditor agent before the customer sees anything.
+3. **Step 3 — Design the Human Escape Hatch First:** As Klarna and Intercom both proved, forcing 100% deflection destroys trust. Build a 1-click human escalation for the top 20–30% complex cases.
+
+## Act 6: What Could Go Wrong? (The Honest Risks) (9:30 – 10:30)
+1. **Token Cost Spikes:** Long multi-turn agent loops can eat into a $0.99 outcome margin if routing isn't optimized.
+2. **Stale Knowledge Bases:** An AI agent is only as accurate as your internal docs—outdated SOPs cause instant wrong answers.
+3. **Over-Deflection Backlash:** Blocking users from reaching humans hurts retention on high-value accounts.
+
+## Act 7: Call to Action & Multi-Channel Bridge (10:30 – 11:00)
+- Download the full 3-Agent Starter Checklist on our **Google / Naver / Tistory Blog**.
+- Join the discussion on **Naver Band & Facebook**, grab the carousel on **Instagram & Threads**, or subscribe to **WhatsApp** for weekly 1-minute AI Agent business briefs.
+
+
+================================================
+FILE: orchestrator/swarm_orchestrator.py
+================================================
+#!/usr/bin/env python3
+"""
+AI Agent Success Stories — 20-Agent Swarm Orchestrator (Agent 01: Chief of Staff)
+
+Commands:
+  python3 orchestrator/swarm_orchestrator.py roster
+      Display the Human CEO + 20 AI Agents roster and their phases.
+
+  python3 orchestrator/swarm_orchestrator.py init --id EP-002 --slug "klarna-ai-swarm"
+      Scaffold a new episode directory with all standard story, audit, and 10 channel files.
+
+  python3 orchestrator/swarm_orchestrator.py validate --episode episodes/EP-001_intercom-fin-ai-agent
+      Verify that an episode satisfies MASTER_STORY_TEMPLATE, MEDIA_CHANNEL_MATRIX, and Red-Team Gate >= 85.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ROSTER_PATH = ROOT / "swarm" / "roster.json"
+
+REQUIRED_CHANNEL_FILES = [
+    "youtube_long.md",
+    "youtube_shorts.md",
+    "google_blog.md",
+    "naver_blog.md",
+    "tistory_blog.md",
+    "naver_band.md",
+    "facebook_post.md",
+    "threads_post.md",
+    "instagram_carousel.md",
+    "whatsapp_broadcast.md",
+]
+
+REQUIRED_STORY_SECTIONS = [
+    "## 0. Episode Metadata Card",
+    "## Act 1:",
+    "## Act 2:",
+    "## Act 3:",
+    "## Act 4:",
+    "## Act 5:",
+    "## Act 6:",
+    "## Act 7:",
+]
+
+
+def load_roster() -> dict:
+    with ROSTER_PATH.open("r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def cmd_roster(_args: argparse.Namespace) -> int:
+    roster = load_roster()
+    print(f"=== {roster['swarm_name']} ===")
+    print(f"Human Leader: {roster['human_leader']['role']} ({roster['human_leader']['id']})")
+    print(f"Total AI Agents: {roster['total_ai_agents']}")
+    print(f"Orchestrator: {roster['orchestrator_id']} | Red-Team Auditor: {roster['auditor_id']}\n")
+
+    current_phase = None
+    for agent in roster["agents"]:
+        if agent["phase"] != current_phase:
+            current_phase = agent["phase"]
+            print(f"\n[{current_phase}]")
+        print(f"  - {agent['id']:22s} | {agent['name']} (ELDO: {agent['eldo_agent_id']})")
+    return 0
+
+
+def cmd_init(args: argparse.Namespace) -> int:
+    ep_dir = ROOT / "episodes" / f"{args.id}_{args.slug}"
+    channels_dir = ep_dir / "channels"
+    channels_dir.mkdir(parents=True, exist_ok=True)
+    (ep_dir / "screenshots" / "research").mkdir(parents=True, exist_ok=True)
+    (ep_dir / "screenshots" / "channels").mkdir(parents=True, exist_ok=True)
+
+    story_path = ep_dir / "story.md"
+    if not story_path.exists():
+        story_path.write_text(
+            f"# {args.id}: [Title Placeholder]\n\n"
+            "## 0. Episode Metadata Card\n"
+            f"- **Episode ID:** `{args.id}`\n\n"
+            "## Act 1: The Hook & The Impossible Problem\n\n"
+            "## Act 2: Why Normal Automation Failed\n\n"
+            "## Act 3: Meet the AI Agent Swarm\n\n"
+            "## Act 4: Real Numbers & Business Impact\n\n"
+            "## Act 5: What to Do & How to Do It for YOUR Business\n\n"
+            "## Act 6: What Could Go Wrong?\n\n"
+            "## Act 7: Call to Action & Multi-Channel Bridge\n",
+            encoding="utf-8",
+        )
+
+    audit_path = ep_dir / "red_team_audit.md"
+    if not audit_path.exists():
+        audit_path.write_text(
+            f"# Red-Team Audit Report — {args.id}\n\n"
+            "## Weakest Points Found\n1. [Pending Agent 18 review]\n\n"
+            "## Killer-Idea Challenges Issued\n- To Agent 07:\n- To Agent 10:\n\n"
+            "## Killer Ideas Proposed & Adopted\n- [ADOPTED] ...\n\n"
+            "## Final Gate Decision\n"
+            "- **Score:** 0 / 100\n"
+            "- **Status:** `REJECT`\n",
+            encoding="utf-8",
+        )
+
+    seo_path = ep_dir / "seo_metadata.json"
+    if not seo_path.exists():
+        seo_path.write_text(
+            json.dumps(
+                {
+                    "episode_id": args.id,
+                    "title_en": "",
+                    "title_kr": "",
+                    "keywords_en": [],
+                    "keywords_kr": [],
+                    "hashtags": ["#AIAgentSuccessStories", "#AIAgents", "#AIAutomation"],
+                },
+                indent=2,
+                ensure_ascii=False,
+            ),
+            encoding="utf-8",
+        )
+
+    for ch_file in REQUIRED_CHANNEL_FILES:
+        p = channels_dir / ch_file
+        if not p.exists():
+            p.write_text(f"# [{args.id}] {ch_file.replace('.md', '').upper()}\n\n[Draft pending]\n", encoding="utf-8")
+
+    print(f"Initialized episode workspace at: {ep_dir}")
+    return 0
+
+
+def cmd_validate(args: argparse.Namespace) -> int:
+    ep_dir = Path(args.episode)
+    if not ep_dir.is_absolute():
+        ep_dir = ROOT / ep_dir
+
+    errors: list[str] = []
+
+    story_path = ep_dir / "story.md"
+    if not story_path.exists():
+        errors.append("Missing story.md")
+    else:
+        story_text = story_path.read_text(encoding="utf-8")
+        for sec in REQUIRED_STORY_SECTIONS:
+            if sec not in story_text:
+                errors.append(f"story.md missing required section: {sec}")
+
+    seo_path = ep_dir / "seo_metadata.json"
+    if not seo_path.exists():
+        errors.append("Missing seo_metadata.json")
+
+    for ch_file in REQUIRED_CHANNEL_FILES:
+        p = ep_dir / "channels" / ch_file
+        if not p.exists():
+            errors.append(f"Missing channel file: channels/{ch_file}")
+        elif len(p.read_text(encoding="utf-8").strip()) < 80:
+            errors.append(f"Channel file too short / unpopulated: channels/{ch_file}")
+
+    audit_path = ep_dir / "red_team_audit.md"
+    if not audit_path.exists():
+        errors.append("Missing red_team_audit.md (Agent 18 gate required)")
+    else:
+        audit_text = audit_path.read_text(encoding="utf-8")
+        score_match = re.search(r"\*\*Score:\*\*\s*(\d+)\s*/\s*100", audit_text)
+        status_pass = "`PASS`" in audit_text or "Status:** PASS" in audit_text
+        if not score_match:
+            errors.append("red_team_audit.md missing '**Score:** XX / 100'")
+        else:
+            score = int(score_match.group(1))
+            if score < 85:
+                errors.append(f"Red-Team Audit score {score}/100 is below required 85/100")
+        if not status_pass:
+            errors.append("Red-Team Audit status is not PASS")
+        if "[ADOPTED]" not in audit_text:
+            errors.append("red_team_audit.md must document at least one [ADOPTED] Killer Idea")
+
+    if errors:
+        print(f"VALIDATION FAILED for {ep_dir.name}:")
+        for err in errors:
+            print(f"  [x] {err}")
+        return 1
+
+    print(f"VALIDATION PASSED for {ep_dir.name}!")
+    print("Ready for Agent 19 (ELDO Browser Ops) staging:")
+    print(
+        f'  CAB_AGENT=eldo_browser_ops SWARM_MODE=stage_all EPISODE_DIR="{ep_dir}" '
+        'node /Users/henryoh/.connect-ai/connect-ai-browser/0.7.10/bin/cab.mjs nodejs -f '
+        f'"{ROOT}/eldo_browser/eldo_swarm_runner.mjs"'
+    )
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="20-Agent Swarm Orchestrator (Agent 01)")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    sub.add_parser("roster", help="Show the 1 Human CEO + 20 AI Agents roster")
+
+    p_init = sub.add_parser("init", help="Initialize a new episode directory")
+    p_init.add_argument("--id", required=True, help="Episode ID (e.g., EP-002)")
+    p_init.add_argument("--slug", required=True, help="URL-friendly slug (e.g., klarna-ai-swarm)")
+
+    p_val = sub.add_parser("validate", help="Validate an episode against all templates and Gate 3")
+    p_val.add_argument("--episode", required=True, help="Path to episode directory")
+
+    args = parser.parse_args()
+    if args.command == "roster":
+        return cmd_roster(args)
+    if args.command == "init":
+        return cmd_init(args)
+    if args.command == "validate":
+        return cmd_validate(args)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+
+================================================
+FILE: swarm/roster.json
+================================================
+{
+  "swarm_name": "AI Agent Success Stories — Global Media Swarm",
+  "version": "1.0.0",
+  "human_leader": {
+    "id": "human-ceo",
+    "role": "Human CEO & Executive Producer",
+    "responsibilities": [
+      "Set strategic direction, brand voice, and target industries",
+      "Approve final story selection at Gate 1",
+      "Provide logins/2FA/CAPTCHA approvals via ELDO task.askHuman()",
+      "Grant final publish greenlight at Gate 3 after Red-Team Audit passes"
+    ]
+  },
+  "total_ai_agents": 20,
+  "orchestrator_id": "01-chief-of-staff",
+  "auditor_id": "18-red-team-auditor",
+  "agents": [
+    {
+      "id": "01-chief-of-staff",
+      "name": "Chief of Staff & Swarm Orchestrator",
+      "phase": "Orchestration (All Phases)",
+      "eldo_agent_id": "chief_of_staff",
+      "role": "Master planner, task allocator, dependency manager, and CEO liaison",
+      "inputs": ["CEO brief", "Analytics feedback from Agent 20", "Red-Team reports from Agent 18"],
+      "outputs": ["Episode Sprint Plan", "Agent task assignments", "Gate readiness summary for Human CEO"],
+      "kpis": ["On-time episode delivery", "100% gate compliance", "Zero unverified claims"]
+    },
+    {
+      "id": "02-trend-scout",
+      "name": "Global Trend & Viral Signal Scout",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "trend_scout",
+      "role": "Scans global ecosystems (Product Hunt, YC, GitHub, X, Reddit, IndieHackers, KR tech media) for emerging AI Agent Swarm businesses",
+      "inputs": ["Industry focus list", "Past episode performance"],
+      "outputs": ["Weekly shortlist of 10-15 candidate AI Agent business stories"],
+      "kpis": ["Signal freshness (<30 days)", "Cross-industry diversity"]
+    },
+    {
+      "id": "03-case-collector",
+      "name": "Deep-Dive Case Collector (ELDO Browser)",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "case_collector",
+      "role": "Uses ELDO browser taskSpaces to gather primary interviews, revenue reports, founder posts, demos, and customer reviews",
+      "inputs": ["Shortlist from Agent 02"],
+      "outputs": ["Raw Evidence Dossier per candidate (URLs, screenshots, transcripts, metrics)"],
+      "kpis": ["Minimum 3 primary sources per case"]
+    },
+    {
+      "id": "04-fact-verifier",
+      "name": "Fact & Anti-Hype Verifier",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "fact_verifier",
+      "role": "Audits claims to separate genuine multi-agent swarm businesses from single-prompt wrappers or fake revenue screenshots",
+      "inputs": ["Raw Evidence Dossier from Agent 03"],
+      "outputs": ["Verification Ledger (Verified / Unverified / Disputed tags per claim)"],
+      "kpis": ["0% fabricated or unattributed claims"]
+    },
+    {
+      "id": "05-case-selector",
+      "name": "Editorial Case Selector",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "case_selector",
+      "role": "Scores verified candidates on Swarm Authenticity, Business Impact, Audience Actionability, and Global Appeal; picks the episode winner",
+      "inputs": ["Verification Ledger from Agent 04"],
+      "outputs": ["Selected Story Brief + Runner-up backlog"],
+      "kpis": ["Score >= 80/100 on selection rubric"]
+    },
+    {
+      "id": "06-business-analyst",
+      "name": "Business Model & ROI Analyst",
+      "phase": "Phase 2: Analysis & Blueprinting",
+      "eldo_agent_id": "business_analyst",
+      "role": "Breaks down market gap, pricing, unit economics, labor/cost savings, revenue growth, and before-vs-after KPIs",
+      "inputs": ["Selected Story Brief", "Evidence Dossier"],
+      "outputs": ["Business & ROI Breakdown Table"],
+      "kpis": ["Concrete before/after metrics", "Clear payback/ROI logic"]
+    },
+    {
+      "id": "07-tech-architect",
+      "name": "AI Agent Swarm Architect",
+      "phase": "Phase 2: Analysis & Blueprinting",
+      "eldo_agent_id": "tech_architect",
+      "role": "Reverse-engineers the real AI Agent Swarm workflow: agent roles, tools, memory, orchestration, human-in-the-loop, and stack cost",
+      "inputs": ["Selected Story Brief", "Technical docs/demos"],
+      "outputs": ["Swarm Architecture Diagram (Mermaid) + Stack & Cost Breakdown"],
+      "kpis": ["Reproducible architecture", "Accurate tool/model attribution"]
+    },
+    {
+      "id": "08-audience-translator",
+      "name": "Actionable Playbook Translator",
+      "phase": "Phase 2: Analysis & Blueprinting",
+      "eldo_agent_id": "audience_translator",
+      "role": "Turns complex tech & business analysis into a step-by-step 'What to do & How to do it' guide for founders and operators",
+      "inputs": ["Outputs from Agents 06 and 07"],
+      "outputs": ["3-Step Starter Playbook + Common Pitfalls + Tool Alternatives"],
+      "kpis": ["Actionable by a non-engineer founder within 1 weekend"]
+    },
+    {
+      "id": "09-story-architect",
+      "name": "Master Story & Narrative Architect",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "story_architect",
+      "role": "Structures the episode into the standardized 7-Act Narrative Arc using MASTER_STORY_TEMPLATE.md",
+      "inputs": ["Outputs from Agents 06, 07, 08"],
+      "outputs": ["Master Story Document (story.md)"],
+      "kpis": ["100% template compliance", "Strong 30-second hook"]
+    },
+    {
+      "id": "10-youtube-scriptwriter",
+      "name": "YouTube Long-Form & Shorts Scriptwriter",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "youtube_scriptwriter",
+      "role": "Writes the full spoken YouTube script (8-15 min) with visual/B-roll cues plus 2-3 vertical Shorts/Reels scripts (45-60 sec)",
+      "inputs": ["Master Story Document from Agent 09"],
+      "outputs": ["youtube_long_script.md", "youtube_shorts_scripts.md"],
+      "kpis": ["High retention pacing", "Clear spoken-word rhythm"]
+    },
+    {
+      "id": "11-visual-director",
+      "name": "Thumbnail, Diagram & Visual Director",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "visual_director",
+      "role": "Designs 3 high-CTR thumbnail concepts, slide/diagram specs, and B-roll shot lists for every channel",
+      "inputs": ["Master Story Document", "YouTube script"],
+      "outputs": ["visual_pack.md (Thumbnails, Diagrams, Carousel Visual Prompts)"],
+      "kpis": ["3 distinct thumbnail angles", "Clean visual hierarchy"]
+    },
+    {
+      "id": "12-seo-metadata",
+      "name": "Global SEO & Algorithm Strategist",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "seo_metadata",
+      "role": "Crafts search-optimized titles, descriptions, tags, chapters, and hashtags tailored for YouTube, Google, and Naver",
+      "inputs": ["Master Story Document", "Keyword trends"],
+      "outputs": ["seo_metadata.json (EN + KR titles, tags, descriptions, chapters)"],
+      "kpis": ["Title A/B variants", "Zero keyword stuffing"]
+    },
+    {
+      "id": "13-longform-blogger",
+      "name": "Multi-Blog Publisher (Google / Naver / Tistory)",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "longform_blogger",
+      "role": "Generates channel-native long-form articles for Google Blogger, Naver Blog, and Tistory Blog with identical core facts",
+      "inputs": ["Master Story Document", "Visual Pack", "SEO Metadata"],
+      "outputs": ["google_blog.md", "naver_blog.md", "tistory_blog.md"],
+      "kpis": ["Platform-native formatting", "Consistent core story"]
+    },
+    {
+      "id": "14-community-publisher",
+      "name": "Community Strategist (Naver Band & Facebook)",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "community_publisher",
+      "role": "Writes discussion-driven posts, polls, and executive summaries for Naver Band and Facebook Pages/Groups",
+      "inputs": ["Master Story Document", "SEO Metadata"],
+      "outputs": ["naver_band.md", "facebook_post.md"],
+      "kpis": ["High comment/discussion prompt quality"]
+    },
+    {
+      "id": "15-shortform-social",
+      "name": "Social Micro-Content Creator (Threads & Instagram)",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "shortform_social",
+      "role": "Creates multi-post Threads chains and Instagram Carousel copy + Reels/Feed captions",
+      "inputs": ["Master Story Document", "Visual Pack"],
+      "outputs": ["threads_post.md", "instagram_carousel.md"],
+      "kpis": ["Scroll-stopping slide 1 hook", "Saveable carousel structure"]
+    },
+    {
+      "id": "16-direct-messenger",
+      "name": "WhatsApp Broadcast & VIP Brief Writer",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "direct_messenger",
+      "role": "Distills each episode into a punchy, mobile-first WhatsApp Channel/Broadcast message with 3 takeaways and direct links",
+      "inputs": ["Master Story Document", "Published/Draft URLs"],
+      "outputs": ["whatsapp_broadcast.md"],
+      "kpis": ["Under 120 words", "Clear 1-tap CTA"]
+    },
+    {
+      "id": "17-localization-editor",
+      "name": "Bilingual Brand & Localization Editor",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "localization_editor",
+      "role": "Polishes English (Global) and Korean (Naver/Tistory/Band) editions for natural tone, consistent terminology, and zero translationese",
+      "inputs": ["All Phase 3 and Phase 4 outputs"],
+      "outputs": ["Localization & Consistency Sign-off"],
+      "kpis": ["100% terminology consistency across 9+ channels"]
+    },
+    {
+      "id": "18-red-team-auditor",
+      "name": "Red-Team Critic & Killer-Idea Catalyst",
+      "phase": "Phase 5: Adversarial Audit (All Gates)",
+      "eldo_agent_id": "red_team_auditor",
+      "role": "MANDATORY ADVERSARIAL AUDITOR: Attacks every draft as a skeptical public, competitor, lawyer, and viewer; exposes weakest points; forces Agents 02-17 to propose Killer Ideas and adopts the best upgrades before release",
+      "inputs": ["All Phase 1-4 artifacts"],
+      "outputs": ["red_team_audit.md (Weaknesses, Risk Score, Killer Idea Challenges, Adopted Upgrades)"],
+      "kpis": ["Score >= 85/100 required to pass", "At least 2 Killer Ideas adopted per episode"]
+    },
+    {
+      "id": "19-eldo-browser-ops",
+      "name": "ELDO Browser Operations Lead",
+      "phase": "Phase 5: Browser Execution & Staging",
+      "eldo_agent_id": "eldo_browser_ops",
+      "role": "Executes CONNECT AI Browser (ELDO) scripts across parallel taskSpaces (cab tile / cab wall) to stage drafts on YouTube Studio, Google Blog, Naver Blog, Tistory, Band, Facebook, Threads, Instagram, and WhatsApp Web",
+      "inputs": ["Approved episode bundle", "Human CEO login/publish confirmations"],
+      "outputs": ["ELDO Staging Report with live draft URLs and screenshots"],
+      "kpis": ["Zero lost drafts", "Clean task.askHuman() handoffs for sensitive steps"]
+    },
+    {
+      "id": "20-analytics-optimizer",
+      "name": "Post-Publish Analytics & Feedback Loop Agent",
+      "phase": "Phase 6: Continuous Optimization",
+      "eldo_agent_id": "analytics_optimizer",
+      "role": "Monitors CTR, watch time, blog search traffic, and social saves across channels; feeds winning patterns back to Agent 01 and Agent 02",
+      "inputs": ["Channel analytics dashboards via ELDO"],
+      "outputs": ["Episode Retrospective & Next-Episode Optimization Brief"],
+      "kpis": ["Measurable CTR/retention improvement every 5 episodes"]
+    }
+  ]
+}
+
+
+================================================
+FILE: templates/MASTER_STORY_TEMPLATE.md
+================================================
+# Master Story Template (Standard Episode Pattern)
+
+> **Rule:** Every episode in this series MUST follow this exact 7-Act structure so the audience always knows what to expect—and every media channel draws from one single source of truth.
+
+---
+
+## 0. Episode Metadata Card
+- **Episode ID:** `EP-XXX`
+- **Title (EN):** `[Hook-driven, non-clickbait title]`
+- **Title (KR):** `[Korean localized title]`
+- **Company / Founder / Project:** `[Name]`
+- **Country / Region:** `[Global / US / KR / EU / etc.]`
+- **Industry / Sector:** `[e.g., E-Commerce / Healthcare / Legal / Logistics / SaaS / Local SMB]`
+- **Swarm Size & Stack:** `[e.g., 5 Agents · CrewAI / LangGraph / OpenAI / ELDO]`
+- **Selection Score (Agent 05):** `XX / 100`
+- **Red-Team Audit Score (Agent 18):** `XX / 100`
+- **Primary Sources (Verified by Agent 04):**
+  1. `[Source Title](URL)` — `[Claim verified]`
+  2. `[Source Title](URL)` — `[Claim verified]`
+  3. `[Source Title](URL)` — `[Claim verified]`
+
+---
+
+## Act 1: The Hook & The Impossible Problem (0:00 – 0:45)
+- **The Hook (First 15 Seconds):** State the concrete, verified outcome (time saved, revenue unlocked, or cost cut) and the surprising industry.
+- **The Old Bottleneck:** What was broken, slow, or expensive before AI Agents? Who was hurting (founder, team, customers)?
+
+## Act 2: Why Normal Automation / Single-Prompt AI Failed (0:45 – 2:00)
+- Explain why a simple ChatGPT prompt or static Zapier rule wasn't enough.
+- Show the *multi-step, judgment-heavy, cross-system* nature of the problem that required a **genuine AI Agent Swarm**.
+
+## Act 3: Meet the AI Agent Swarm (2:00 – 4:30)
+- **Swarm Org Chart (Mermaid Diagram):** Show each agent, its role, its tools, and how they hand off work (including the Human-in-the-Loop checkpoint).
+- **Agent Roster Table:**
+  | Agent Name | Role | Tools / APIs / Browser | Handoff Trigger |
+  | :--- | :--- | :--- | :--- |
+  | Agent A | ... | ... | ... |
+  | Agent B | ... | ... | ... |
+
+## Act 4: Real Numbers & Business Impact (4:30 – 6:30)
+- **Before vs. After KPI Table (Verified by Agent 04 & 06):**
+  | Metric | Before AI Swarm | After AI Swarm | Source / Note |
+  | :--- | :--- | :--- | :--- |
+  | Time per task | ... | ... | ... |
+  | Monthly operating cost | ... | ... | ... |
+  | Revenue / Conversion / Output | ... | ... | ... |
+- **Unit Economics & Payback:** What does the AI stack cost per month vs. value created?
+
+## Act 5: What to Do & How to Do It for YOUR Business (6:30 – 9:30)
+> *This is the core value for our audience.*
+- **What You Can Copy Today (Even Without Coding):**
+  1. **Step 1 — Pick the 1 Bottleneck:** Exact criteria to spot a swarm-ready workflow in your business.
+  2. **Step 2 — Assign 3 Core Roles (Planner, Worker, Auditor):** How to mirror this swarm with off-the-shelf tools or ELDO browser agents.
+  3. **Step 3 — Set the Human Gate:** Where *you* (the Human CEO) stay in control (money, logins, public publishing).
+- **Weekend Starter Stack:** Low-cost / no-code vs. developer stack options.
+
+## Act 6: What Could Go Wrong? (The Honest Risks) (9:30 – 10:30)
+- **3 Real Failure Modes:** Hallucinations, API/platform rate limits, compliance/privacy risks—and how the business solved them.
+
+## Act 7: Call to Action & Multi-Channel Bridge (10:30 – 11:00)
+- Direct viewers/readers to the full written blueprint (Blog), community discussion (Band / Facebook), quick summary (Threads / Instagram / WhatsApp), and next episode preview.
+
+
+================================================
+FILE: templates/MEDIA_CHANNEL_MATRIX.md
+================================================
+# Identical Multi-Media Channel Execution Matrix
+
+> **Rule:** Every single story (`EP-XXX`) MUST be packaged and staged across **all 9+ channels below** using the exact same verified facts, identical episode ID, and platform-native formatting.
+
+| # | Channel | Owner Agent | Output File | Format & Length | Core Structure | ELDO Browser Target |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **YouTube (Long-Form)** | Agent 10 (`youtube-scriptwriter`) + Agent 11 + Agent 12 | `channels/youtube_long.md` | 8–15 min spoken script (~1,500–2,200 words) | 7-Act Narrative + Chapters + B-Roll cues + 3 Thumbnail concepts | `studio.youtube.com` |
+| 2 | **YouTube Shorts** | Agent 10 (`youtube-scriptwriter`) | `channels/youtube_shorts.md` | 2–3 scripts × 45–60 sec (~130–160 words each) | 3-sec visual hook → 1 surprising stat → 3-agent diagram → CTA to full video | `studio.youtube.com` |
+| 3 | **Google Blog (Blogger)** | Agent 13 (`longform-blogger`) | `channels/google_blog.md` | 1,200–1,800 words (EN, SEO-structured) | Executive Summary + Mermaid/Image Diagram + KPI Table + 3-Step Playbook + Sources | `blogger.com` |
+| 4 | **Naver Blog** | Agent 13 (`longform-blogger`) + Agent 17 | `channels/naver_blog.md` | 1,500–2,200자 (KR, scannable blocks, mobile-first) | 공감 훅 → 핵심 요약 박스 → 에이전트 구조도 → 비포/애프터 표 → 내 사업 적용 3단계 → 해시태그 | `blog.naver.com` |
+| 5 | **Tistory Blog** | Agent 13 (`longform-blogger`) + Agent 17 | `channels/tistory_blog.md` | 1,500–2,500자 (KR, tech/business depth, clean H2/H3) | 심층 케이스 분석 + 스택/비용 비교표 + 실전 프롬프트/워크플로우 + 참고 링크 | `tistory.com` |
+| 6 | **Naver Band** | Agent 14 (`community-publisher`) | `channels/naver_band.md` | 250–400자 (KR, community discussion + poll) | 핵심 인사이트 3줄 + 유튜브/블로그 링크 + 멤버 질문("여러분 업종에서는 어디에 쓰고 싶으신가요?") | `band.us` |
+| 7 | **Facebook** | Agent 14 (`community-publisher`) | `channels/facebook_post.md` | 180–300 words (EN/KR, story hook + link card) | Contrarian opening line → 3 bullet results → Blueprint link → Comment prompt | `facebook.com` |
+| 8 | **Threads** | Agent 15 (`shortform-social`) | `channels/threads_post.md` | 4–6 connected posts (≤ 500 chars each) | Post 1: Bold hook → Post 2: The problem → Post 3: The Swarm → Post 4: Real numbers → Post 5: How to copy → Post 6: Link | `threads.net` |
+| 9 | **Instagram** | Agent 15 (`shortform-social`) + Agent 11 | `channels/instagram_carousel.md` | 7–10 Carousel slides + Caption + Hashtags | Slide 1: Hook → Slides 2–3: Problem → Slides 4–6: Swarm Diagram → Slide 7–8: KPIs & How-To → Slide 9: CTA | `instagram.com` |
+| 10 | **WhatsApp** | Agent 16 (`direct-messenger`) | `channels/whatsapp_broadcast.md` | ≤ 120 words (mobile-first executive brief) | Emoji header + 1-sentence story + 3 bullet takeaways + 1 direct YouTube/Blog link | `web.whatsapp.com` |
+
+---
+
+## Channel Synchronization Rules
+1. **Single Source of Truth:** All 10 outputs are derived from `story.md` and `seo_metadata.json`. No agent may invent a stat that is not in `story.md`.
+2. **Identical Episode Tagging:** Every post/video includes `[EP-XXX]` or `#AIAgentSuccessStories` so cross-channel attribution works cleanly.
+3. **Human-in-the-Loop Publishing:** ELDO (`19-eldo-browser-ops`) creates **drafts** and takes screenshots for verification, then pauses with `task.askHuman()` before clicking final **Publish / Send** on any public channel.
+
+
+================================================
+FILE: templates/RED_TEAM_AUDIT_PROTOCOL.md
+================================================
+# Red-Team Audit & Killer-Idea Protocol (Agent 18)
+
+> **Purpose:** Agent 18 (`18-red-team-auditor`) is the **mandatory adversarial gatekeeper** of the 20-Agent Swarm. Nothing is staged or published to the public without surviving Agent 18's critique and **Killer-Idea Upgrade Loop**.
+
+---
+
+## 1. Core Mandate of Agent 18
+1. **Assume the Worst Public Reception:** Read every story, script, diagram, and social post as:
+   - A skeptical industry practitioner ("This looks like AI hype—where's the real proof?")
+   - A busy business owner ("Okay, cool story, but *how* do I actually implement this tomorrow?")
+   - A platform moderator / legal reviewer ("Are these revenue numbers attributed? Any copyright/trademark/TOS risks?")
+   - A bored YouTube viewer at 0:15 ("Why should I keep watching?")
+2. **Expose the Weakest Points:** Identify the top 5–7 vulnerabilities before the public ever sees them.
+3. **Force the Killer-Idea Upgrade Loop:** Do **not** just criticize. Issue direct challenges to specific agents (e.g., Agent 07 Tech Architect, Agent 09 Story Architect, Agent 11 Visual Director, Agent 13–16 Channel Publishers) demanding **better, sharper, higher-value "Killer Ideas"**.
+4. **Adopt & Verify:** Select the strongest Killer Ideas, require the responsible agents to integrate them, and re-score.
+
+---
+
+## 2. Three Mandatory Audit Gates
+
+| Gate | Trigger Point | What Agent 18 Audits | Pass Threshold |
+| :--- | :--- | :--- | :--- |
+| **Gate 1: Truth & Value** | After Phase 1 & 2 | Is this a *genuine* AI Agent Swarm (not a single ChatGPT prompt)? Are numbers verified? Is the "How-To" playbook actionable? | **≥ 85 / 100** |
+| **Gate 2: Story & Hook** | After Phase 3 | Will viewers click and stay past 30s? Is the YouTube script tight? Are thumbnails/titles irresistible without clickbait? | **≥ 85 / 100** |
+| **Gate 3: Public & Channel** | After Phase 4 | Are all 9+ channels aligned, native to each platform, culturally natural (EN/KR), and free of legal/credibility/link errors? | **≥ 85 / 100** |
+
+---
+
+## 3. Scoring Rubric (100 Points)
+
+| Dimension | Weight | Failure Condition (Auto-Reject if < 50% of weight) |
+| :--- | :---: | :--- |
+| **1. Evidence & Credibility** | 25 | Unverified revenue/ROI claims or missing primary source URLs |
+| **2. "What & How" Actionability** | 25 | Audience cannot tell *what* tools/agents to use or *how* to start |
+| **3. Hook & Retention Power** | 20 | Weak opening 30 seconds or generic/boring title & thumbnail |
+| **4. Multi-Channel Cohesion** | 15 | Channels contradict each other or look like lazy copy-paste |
+| **5. Public Risk & Compliance** | 15 | Defamation risk, unattributed screenshots, or platform policy violation |
+
+---
+
+## 4. The "Killer-Idea Upgrade Loop" Template
+
+Every `red_team_audit.md` file inside an episode folder MUST include this exact section:
+
+```markdown
+## Weakest Points Found
+1. **[Category — e.g., Credibility / Hook / Actionability]:** Exact flaw + line/file reference.
+2. ...
+
+## Killer-Idea Challenges Issued
+- **To Agent 07 (`tech-architect`):** [Specific challenge, e.g., "The architecture diagram is too abstract. Show the exact 3-step prompt/tool handoff and monthly API cost."]
+- **To Agent 10 (`youtube-scriptwriter`):** [Specific challenge, e.g., "Replace the generic intro with the exact $X saved in 48 hours and show the live dashboard."]
+- **To Agent 15 (`shortform-social`):** [Specific challenge, e.g., "Turn Slide 2 into a 'Before vs. After' comparison table people will bookmark."]
+
+## Killer Ideas Proposed & Adopted
+- **[ADOPTED] Killer Idea #1 (from Agent 07):** ...
+- **[ADOPTED] Killer Idea #2 (from Agent 10):** ...
+- **[REJECTED / DEFERRED] Idea #3:** Reason.
+
+## Final Gate Decision
+- **Score:** XX / 100
+- **Status:** `PASS` (Proceed to ELDO Browser Staging) | `REJECT` (Return to Chief of Staff for revision)
+```
+
