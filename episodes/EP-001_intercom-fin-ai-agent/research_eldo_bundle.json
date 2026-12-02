@@ -1,0 +1,21 @@
+{
+  "spaceId": 1,
+  "findings": [
+    {
+      "key": "yc_agents",
+      "url": "https://www.ycombinator.com/companies?tags=AI%20Assistant",
+      "title": "The YC Startup Directory | Y Combinator",
+      "screenshot": "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent/screenshots/research/yc_agents.png",
+      "excerpt": "{\"description\":\"A list of companies YC has funded across many verticals including hardware, edtech, biotech, healthcare, developer tools, consumer and enterprise, to name a few.\",\"headings\":[{\"level\":4,\"text\":\"Batch\"},{\"level\":4,\"text\":\"Industry\"},{\"level\":4,\"text\":\"HQ Region\"},{\"level\":4,\"text\":\"Company Size\"},{\"level\":4,\"text\":\"Primary Partner\"}],\"lang\":\"en\",\"links\":[{\"href\":\"https://www.ycombinator.com/companies?tags=AI%20Assistant#\",\"text\":\"See all options\"}],\"markdown\":\"Sort by\\nDefault\\nLaunch Date\\n💎 Top Companies\\nIs Hiring\\nNonprofit\\n\\n#### Batch\\n\\nAll batches\\nSummer 2027\\nWinter 2027\\nFall 2026\\nSummer 2026\\nSpring 2026\\nWinter 2026\\nFall 2025\\nSee all options\\n\\n#### Industry\\n\\nAll industries\\nB2B\\nFintech\\nConsumer\\nIndustrials\\nHealthcare\\nEducation\\nReal Estate and Construction\\nSee all options\\n\\n#### HQ Region\\n\\nAnywhere\\nAmerica / Canada\\nRemote\\nEurope\\nSouth Asia\\nLatin America\\nSoutheast Asia\\nMiddle East and North Africa\\nAfrica\\nEast Asia\\nOceania\\n\\n#### Company Size\\n\\n1 - 1,000+\\n\\n#### Primary Partner\\n\\nAll GPs\\nJared\\nGustaf\\nBrad\\nAaron\\nNicolas\\nDiana\\nHarj\\nSee all options\\nPublic Application Video\\nPublic Demo Day Video\\nHas Application Answers",
+      "collectedAt": "2026-12-02T14:18:42.968Z"
+    },
+    {
+      "key": "producthunt_agents",
+      "url": "https://www.producthunt.com/search?q=ai%20agent",
+      "title": "Product Hunt – The best new products in tech.",
+      "screenshot": "/Users/henryoh/AI_Trading/follower_distribution_pack/AI Agent Success Stories/episodes/EP-001_intercom-fin-ai-agent/screenshots/research/producthunt_agents.png",
+      "excerpt": "{\"description\":\"Product Hunt is a curation of the best new products, every day. Discover the latest mobile apps, websites, and technology products that everyone's talking about.\",\"headings\":[],\"lang\":\"en\",\"links\":[{\"href\":\"https://www.producthunt.com/search?q=ai+agent&page=1\",\"text\":\"1\"},{\"href\":\"https://www.producthunt.com/search?q=ai+agent&page=2\",\"text\":\"2\"},{\"href\":\"https://www.producthunt.com/search?q=ai+agent&page=3\",\"text\":\"3\"}],\"markdown\":\"/ai\\nAccess ChatGPT anywhere you type '/ai'\\n2 reviews\\nNaoma AI Demo Agent\\nThe first video agent that runs conversational product demos\\n6 reviews\\nSider: AI Research Agent & Extension\\nDeep Research Agent & AI Research Browser Extension\\n25 reviews\\nAI by WiziShop\\nThe first Artificial Intelligence for ecommerce!\\nAI Agent Platform by CometChat\\nAI Copilot for your website/app. Free for first 500 teams.\\n2 reviews\\nFuseBase\\nInternal and external workspaces powered by AI agents\\n63 reviews\\nPeakflo AI\\nAgentic workflows that automate complex ops\\n1 review\\nSemos.ai Manager Agents\\nAI agents purpose-built for managers\\nagent.ai\\nThe only professional network for AI agents\\n1 review\\nNotion\\nThe all-in-one workspace\\n1.4K reviews\\nFirst\\",
+      "collectedAt": "2026-12-02T14:18:46.417Z"
+    }
+  ]
+}

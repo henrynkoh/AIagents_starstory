@@ -1,0 +1,219 @@
+{
+  "swarm_name": "AI Agent Success Stories — Global Media Swarm",
+  "version": "1.0.0",
+  "human_leader": {
+    "id": "human-ceo",
+    "role": "Human CEO & Executive Producer",
+    "responsibilities": [
+      "Set strategic direction, brand voice, and target industries",
+      "Approve final story selection at Gate 1",
+      "Provide logins/2FA/CAPTCHA approvals via ELDO task.askHuman()",
+      "Grant final publish greenlight at Gate 3 after Red-Team Audit passes"
+    ]
+  },
+  "total_ai_agents": 20,
+  "orchestrator_id": "01-chief-of-staff",
+  "auditor_id": "18-red-team-auditor",
+  "agents": [
+    {
+      "id": "01-chief-of-staff",
+      "name": "Chief of Staff & Swarm Orchestrator",
+      "phase": "Orchestration (All Phases)",
+      "eldo_agent_id": "chief_of_staff",
+      "role": "Master planner, task allocator, dependency manager, and CEO liaison",
+      "inputs": ["CEO brief", "Analytics feedback from Agent 20", "Red-Team reports from Agent 18"],
+      "outputs": ["Episode Sprint Plan", "Agent task assignments", "Gate readiness summary for Human CEO"],
+      "kpis": ["On-time episode delivery", "100% gate compliance", "Zero unverified claims"]
+    },
+    {
+      "id": "02-trend-scout",
+      "name": "Global Trend & Viral Signal Scout",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "trend_scout",
+      "role": "Scans global ecosystems (Product Hunt, YC, GitHub, X, Reddit, IndieHackers, KR tech media) for emerging AI Agent Swarm businesses",
+      "inputs": ["Industry focus list", "Past episode performance"],
+      "outputs": ["Weekly shortlist of 10-15 candidate AI Agent business stories"],
+      "kpis": ["Signal freshness (<30 days)", "Cross-industry diversity"]
+    },
+    {
+      "id": "03-case-collector",
+      "name": "Deep-Dive Case Collector (ELDO Browser)",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "case_collector",
+      "role": "Uses ELDO browser taskSpaces to gather primary interviews, revenue reports, founder posts, demos, and customer reviews",
+      "inputs": ["Shortlist from Agent 02"],
+      "outputs": ["Raw Evidence Dossier per candidate (URLs, screenshots, transcripts, metrics)"],
+      "kpis": ["Minimum 3 primary sources per case"]
+    },
+    {
+      "id": "04-fact-verifier",
+      "name": "Fact & Anti-Hype Verifier",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "fact_verifier",
+      "role": "Audits claims to separate genuine multi-agent swarm businesses from single-prompt wrappers or fake revenue screenshots",
+      "inputs": ["Raw Evidence Dossier from Agent 03"],
+      "outputs": ["Verification Ledger (Verified / Unverified / Disputed tags per claim)"],
+      "kpis": ["0% fabricated or unattributed claims"]
+    },
+    {
+      "id": "05-case-selector",
+      "name": "Editorial Case Selector",
+      "phase": "Phase 1: Discovery & Intelligence",
+      "eldo_agent_id": "case_selector",
+      "role": "Scores verified candidates on Swarm Authenticity, Business Impact, Audience Actionability, and Global Appeal; picks the episode winner",
+      "inputs": ["Verification Ledger from Agent 04"],
+      "outputs": ["Selected Story Brief + Runner-up backlog"],
+      "kpis": ["Score >= 80/100 on selection rubric"]
+    },
+    {
+      "id": "06-business-analyst",
+      "name": "Business Model & ROI Analyst",
+      "phase": "Phase 2: Analysis & Blueprinting",
+      "eldo_agent_id": "business_analyst",
+      "role": "Breaks down market gap, pricing, unit economics, labor/cost savings, revenue growth, and before-vs-after KPIs",
+      "inputs": ["Selected Story Brief", "Evidence Dossier"],
+      "outputs": ["Business & ROI Breakdown Table"],
+      "kpis": ["Concrete before/after metrics", "Clear payback/ROI logic"]
+    },
+    {
+      "id": "07-tech-architect",
+      "name": "AI Agent Swarm Architect",
+      "phase": "Phase 2: Analysis & Blueprinting",
+      "eldo_agent_id": "tech_architect",
+      "role": "Reverse-engineers the real AI Agent Swarm workflow: agent roles, tools, memory, orchestration, human-in-the-loop, and stack cost",
+      "inputs": ["Selected Story Brief", "Technical docs/demos"],
+      "outputs": ["Swarm Architecture Diagram (Mermaid) + Stack & Cost Breakdown"],
+      "kpis": ["Reproducible architecture", "Accurate tool/model attribution"]
+    },
+    {
+      "id": "08-audience-translator",
+      "name": "Actionable Playbook Translator",
+      "phase": "Phase 2: Analysis & Blueprinting",
+      "eldo_agent_id": "audience_translator",
+      "role": "Turns complex tech & business analysis into a step-by-step 'What to do & How to do it' guide for founders and operators",
+      "inputs": ["Outputs from Agents 06 and 07"],
+      "outputs": ["3-Step Starter Playbook + Common Pitfalls + Tool Alternatives"],
+      "kpis": ["Actionable by a non-engineer founder within 1 weekend"]
+    },
+    {
+      "id": "09-story-architect",
+      "name": "Master Story & Narrative Architect",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "story_architect",
+      "role": "Structures the episode into the standardized 7-Act Narrative Arc using MASTER_STORY_TEMPLATE.md",
+      "inputs": ["Outputs from Agents 06, 07, 08"],
+      "outputs": ["Master Story Document (story.md)"],
+      "kpis": ["100% template compliance", "Strong 30-second hook"]
+    },
+    {
+      "id": "10-youtube-scriptwriter",
+      "name": "YouTube Long-Form & Shorts Scriptwriter",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "youtube_scriptwriter",
+      "role": "Writes the full spoken YouTube script (8-15 min) with visual/B-roll cues plus 2-3 vertical Shorts/Reels scripts (45-60 sec)",
+      "inputs": ["Master Story Document from Agent 09"],
+      "outputs": ["youtube_long_script.md", "youtube_shorts_scripts.md"],
+      "kpis": ["High retention pacing", "Clear spoken-word rhythm"]
+    },
+    {
+      "id": "11-visual-director",
+      "name": "Thumbnail, Diagram & Visual Director",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "visual_director",
+      "role": "Designs 3 high-CTR thumbnail concepts, slide/diagram specs, and B-roll shot lists for every channel",
+      "inputs": ["Master Story Document", "YouTube script"],
+      "outputs": ["visual_pack.md (Thumbnails, Diagrams, Carousel Visual Prompts)"],
+      "kpis": ["3 distinct thumbnail angles", "Clean visual hierarchy"]
+    },
+    {
+      "id": "12-seo-metadata",
+      "name": "Global SEO & Algorithm Strategist",
+      "phase": "Phase 3: Storytelling & Core Production",
+      "eldo_agent_id": "seo_metadata",
+      "role": "Crafts search-optimized titles, descriptions, tags, chapters, and hashtags tailored for YouTube, Google, and Naver",
+      "inputs": ["Master Story Document", "Keyword trends"],
+      "outputs": ["seo_metadata.json (EN + KR titles, tags, descriptions, chapters)"],
+      "kpis": ["Title A/B variants", "Zero keyword stuffing"]
+    },
+    {
+      "id": "13-longform-blogger",
+      "name": "Multi-Blog Publisher (Google / Naver / Tistory)",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "longform_blogger",
+      "role": "Generates channel-native long-form articles for Google Blogger, Naver Blog, and Tistory Blog with identical core facts",
+      "inputs": ["Master Story Document", "Visual Pack", "SEO Metadata"],
+      "outputs": ["google_blog.md", "naver_blog.md", "tistory_blog.md"],
+      "kpis": ["Platform-native formatting", "Consistent core story"]
+    },
+    {
+      "id": "14-community-publisher",
+      "name": "Community Strategist (Naver Band & Facebook)",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "community_publisher",
+      "role": "Writes discussion-driven posts, polls, and executive summaries for Naver Band and Facebook Pages/Groups",
+      "inputs": ["Master Story Document", "SEO Metadata"],
+      "outputs": ["naver_band.md", "facebook_post.md"],
+      "kpis": ["High comment/discussion prompt quality"]
+    },
+    {
+      "id": "15-shortform-social",
+      "name": "Social Micro-Content Creator (Threads & Instagram)",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "shortform_social",
+      "role": "Creates multi-post Threads chains and Instagram Carousel copy + Reels/Feed captions",
+      "inputs": ["Master Story Document", "Visual Pack"],
+      "outputs": ["threads_post.md", "instagram_carousel.md"],
+      "kpis": ["Scroll-stopping slide 1 hook", "Saveable carousel structure"]
+    },
+    {
+      "id": "16-direct-messenger",
+      "name": "WhatsApp Broadcast & VIP Brief Writer",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "direct_messenger",
+      "role": "Distills each episode into a punchy, mobile-first WhatsApp Channel/Broadcast message with 3 takeaways and direct links",
+      "inputs": ["Master Story Document", "Published/Draft URLs"],
+      "outputs": ["whatsapp_broadcast.md"],
+      "kpis": ["Under 120 words", "Clear 1-tap CTA"]
+    },
+    {
+      "id": "17-localization-editor",
+      "name": "Bilingual Brand & Localization Editor",
+      "phase": "Phase 4: Multi-Media Adaptation",
+      "eldo_agent_id": "localization_editor",
+      "role": "Polishes English (Global) and Korean (Naver/Tistory/Band) editions for natural tone, consistent terminology, and zero translationese",
+      "inputs": ["All Phase 3 and Phase 4 outputs"],
+      "outputs": ["Localization & Consistency Sign-off"],
+      "kpis": ["100% terminology consistency across 9+ channels"]
+    },
+    {
+      "id": "18-red-team-auditor",
+      "name": "Red-Team Critic & Killer-Idea Catalyst",
+      "phase": "Phase 5: Adversarial Audit (All Gates)",
+      "eldo_agent_id": "red_team_auditor",
+      "role": "MANDATORY ADVERSARIAL AUDITOR: Attacks every draft as a skeptical public, competitor, lawyer, and viewer; exposes weakest points; forces Agents 02-17 to propose Killer Ideas and adopts the best upgrades before release",
+      "inputs": ["All Phase 1-4 artifacts"],
+      "outputs": ["red_team_audit.md (Weaknesses, Risk Score, Killer Idea Challenges, Adopted Upgrades)"],
+      "kpis": ["Score >= 85/100 required to pass", "At least 2 Killer Ideas adopted per episode"]
+    },
+    {
+      "id": "19-eldo-browser-ops",
+      "name": "ELDO Browser Operations Lead",
+      "phase": "Phase 5: Browser Execution & Staging",
+      "eldo_agent_id": "eldo_browser_ops",
+      "role": "Executes CONNECT AI Browser (ELDO) scripts across parallel taskSpaces (cab tile / cab wall) to stage drafts on YouTube Studio, Google Blog, Naver Blog, Tistory, Band, Facebook, Threads, Instagram, and WhatsApp Web",
+      "inputs": ["Approved episode bundle", "Human CEO login/publish confirmations"],
+      "outputs": ["ELDO Staging Report with live draft URLs and screenshots"],
+      "kpis": ["Zero lost drafts", "Clean task.askHuman() handoffs for sensitive steps"]
+    },
+    {
+      "id": "20-analytics-optimizer",
+      "name": "Post-Publish Analytics & Feedback Loop Agent",
+      "phase": "Phase 6: Continuous Optimization",
+      "eldo_agent_id": "analytics_optimizer",
+      "role": "Monitors CTR, watch time, blog search traffic, and social saves across channels; feeds winning patterns back to Agent 01 and Agent 02",
+      "inputs": ["Channel analytics dashboards via ELDO"],
+      "outputs": ["Episode Retrospective & Next-Episode Optimization Brief"],
+      "kpis": ["Measurable CTR/retention improvement every 5 episodes"]
+    }
+  ]
+}
