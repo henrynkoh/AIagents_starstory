@@ -2,7 +2,9 @@
 
 # AI Agent Success Stories — 20-Agent Swarm & ELDO Media Factory
 
-[![Open Live Web App](https://img.shields.io/badge/▶%20OPEN%20LIVE%20WEB%20APP-http%3A%2F%2Flocalhost%3A3099%2F-dc2626?style=for-the-badge)](http://localhost:3099/)
+[![Open Live Web App](https://img.shields.io/badge/▶%20OPEN%20LIVE%20WEB%20APP-https%3A%2F%2Fhenrynkoh.github.io%2FAIagents__starstory%2F-dc2626?style=for-the-badge)](https://henrynkoh.github.io/AIagents_starstory/)
+
+*(Local dev URL when running locally: [http://localhost:3099/](http://localhost:3099/))*
 
 **Plan · Collect · Verify · Script · Red-Team Audit · Publish Across 10+ Channels**  
 *Real global business success stories powered by genuine AI Agent Swarms — showing entrepreneurs **what to do** and **how to do it**.*

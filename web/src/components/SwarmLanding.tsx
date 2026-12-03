@@ -241,7 +241,7 @@ export default function SwarmLanding() {
               </a>
             </div>
             <img
-              src="/assets/gitdiagram-visual.svg"
+              src="./assets/gitdiagram-visual.svg"
               alt="GitDiagram Architecture Visual"
               style={{ width: "100%", height: "auto", borderRadius: "10px", display: "block" }}
             />
@@ -266,7 +266,7 @@ export default function SwarmLanding() {
               </button>
             </div>
             <img
-              src="/assets/gitingest-visual.svg"
+              src="./assets/gitingest-visual.svg"
               alt="Gitingest Prompt Digest Visual"
               style={{ width: "100%", height: "auto", borderRadius: "10px", display: "block" }}
             />
