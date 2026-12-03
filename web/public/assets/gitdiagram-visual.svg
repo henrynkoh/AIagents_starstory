@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="100%" stop-color="#111623"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5b942"/>
+      <stop offset="100%" stop-color="#ffd97d"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f5b942"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="18" fill="url(#bg)"/>
+  <rect x="16" y="16" width="1168" height="608" rx="14" fill="none" stroke="#262c3d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="48" y="60" fill="#f5b942" font-size="13" font-weight="700" letter-spacing="2">GITDIAGRAM ARCHITECTURE</text>
+  <text x="48" y="92" fill="#ffffff" font-size="26" font-weight="800">henrynkoh/AIagents_starstory — 20-Agent Swarm &amp; ELDO System</text>
+  <rect x="935" y="44" width="215" height="34" rx="17" fill="#1b2131" stroke="#f5b942" stroke-width="1"/>
+  <text x="1042" y="66" text-anchor="middle" fill="#ffd97d" font-size="12" font-weight="600">gitdiagram.com/henrynkoh</text>
+
+  <!-- Human CEO & Chief of Staff -->
+  <rect x="48" y="130" width="240" height="86" rx="12" fill="#171b26" stroke="#f5b942" stroke-width="2"/>
+  <text x="168" y="162" text-anchor="middle" fill="#ffd97d" font-size="15" font-weight="700">Human CEO</text>
+  <text x="168" y="185" text-anchor="middle" fill="#9ca3af" font-size="12">Vision · Gate 1-3 Approvals</text>
+  <text x="168" y="203" text-anchor="middle" fill="#9ca3af" font-size="11">ELDO askHuman() Logins</text>
+
+  <rect x="360" y="130" width="320" height="86" rx="12" fill="#171b26" stroke="#60a5fa" stroke-width="2"/>
+  <text x="520" y="160" text-anchor="middle" fill="#93c5fd" font-size="15" font-weight="700">Agent 01: Chief of Staff</text>
+  <text x="520" y="183" text-anchor="middle" fill="#cbd5e1" font-size="12">orchestrator/swarm_orchestrator.py</text>
+  <text x="520" y="202" text-anchor="middle" fill="#9ca3af" font-size="11">Plans · Allocates 19 Agents · Validates</text>
+
+  <rect x="760" y="130" width="390" height="86" rx="12" fill="#171b26" stroke="#34d399" stroke-width="1.5"/>
+  <text x="955" y="160" text-anchor="middle" fill="#6ee7b7" font-size="15" font-weight="700">Standardization Layer (templates/)</text>
+  <text x="955" y="183" text-anchor="middle" fill="#cbd5e1" font-size="12">MASTER_STORY_TEMPLATE (7-Act Arc)</text>
+  <text x="955" y="202" text-anchor="middle" fill="#9ca3af" font-size="11">MEDIA_CHANNEL_MATRIX · RED_TEAM_PROTOCOL</text>
+
+  <!-- Arrows top row -->
+  <line x1="288" y1="173" x2="352" y2="173" stroke="#f5b942" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="680" y1="173" x2="752" y2="173" stroke="#60a5fa" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Middle Layer: Swarm Phases -->
+  <rect x="48" y="260" width="350" height="150" rx="12" fill="#131722" stroke="#2c344a" stroke-width="1.5"/>
+  <text x="70" y="290" fill="#f5b942" font-size="14" font-weight="700">Agents 02–08: Intelligence &amp; Blueprint</text>
+  <text x="70" y="318" fill="#e5e7eb" font-size="12">• 02 Trend Scout · 03 Case Collector (ELDO)</text>
+  <text x="70" y="340" fill="#e5e7eb" font-size="12">• 04 Fact Verifier · 05 Case Selector</text>
+  <text x="70" y="362" fill="#e5e7eb" font-size="12">• 06 Business Analyst · 07 Tech Architect</text>
+  <text x="70" y="384" fill="#e5e7eb" font-size="12">• 08 Audience Actionable Playbook</text>
+
+  <rect x="425" y="260" width="350" height="150" rx="12" fill="#131722" stroke="#2c344a" stroke-width="1.5"/>
+  <text x="447" y="290" fill="#f5b942" font-size="14" font-weight="700">Agents 09–17: Story &amp; 10 Channels</text>
+  <text x="447" y="318" fill="#e5e7eb" font-size="12">• 09 Story Architect · 10 YT Long &amp; Shorts</text>
+  <text x="447" y="340" fill="#e5e7eb" font-size="12">• 11 Visual Director · 12 Global SEO</text>
+  <text x="447" y="362" fill="#e5e7eb" font-size="12">• 13 Blogs (Google/Naver/Tistory)</text>
+  <text x="447" y="384" fill="#e5e7eb" font-size="12">• 14–17 Band · FB · Threads · IG · WhatsApp</text>
+
+  <rect x="802" y="260" width="348" height="150" rx="12" fill="#211419" stroke="#f43f5e" stroke-width="2"/>
+  <text x="824" y="290" fill="#fda4af" font-size="14" font-weight="700">Agent 18: Red-Team Auditor (Gate ≥ 85)</text>
+  <text x="824" y="318" fill="#fecdd3" font-size="12">• Attacks public weaknesses &amp; hype</text>
+  <text x="824" y="340" fill="#fecdd3" font-size="12">• Forces Killer-Idea Upgrade Loop</text>
+  <text x="824" y="362" fill="#fecdd3" font-size="12">• Adopts top fixes into story &amp; channels</text>
+  <text x="824" y="384" fill="#6ee7b7" font-size="12" font-weight="700">✓ EP-001 Verified: 91 / 100 PASS</text>
+
+  <line x1="520" y1="216" x2="225" y2="254" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+  <line x1="520" y1="216" x2="590" y2="254" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+  <line x1="398" y1="335" x2="418" y2="335" stroke="#f5b942" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="775" y1="335" x2="795" y2="335" stroke="#f5b942" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Bottom Layer: ELDO & Episode Output & Next.js -->
+  <rect x="48" y="455" width="530" height="135" rx="12" fill="#171b26" stroke="#f5b942" stroke-width="1.5"/>
+  <text x="70" y="486" fill="#ffd97d" font-size="15" font-weight="700">Agent 19: CONNECT AI Browser (ELDO) — eldo_browser/</text>
+  <text x="70" y="512" fill="#cbd5e1" font-size="12">• eldo_swarm_runner.mjs (Research &amp; Stage All 9 Platforms)</text>
+  <text x="70" y="534" fill="#cbd5e1" font-size="12">• channel_publishers.mjs (Parallel taskSpaces · cab wall)</text>
+  <text x="70" y="556" fill="#9ca3af" font-size="12">• Agent 20 Analytics Optimizer feeds learnings back to Agent 01</text>
+
+  <rect x="610" y="455" width="540" height="135" rx="12" fill="#171b26" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="632" y="486" fill="#c4b5fd" font-size="15" font-weight="700">EP-001 Bundle &amp; Interactive Next.js Web App (web/)</text>
+  <text x="632" y="512" fill="#cbd5e1" font-size="12">• episodes/EP-001_intercom-fin-ai-agent/ (10 Channels + 9 Ads)</text>
+  <text x="632" y="534" fill="#cbd5e1" font-size="12">• web/ (React + Next.js + TypeScript Interactive Showcase)</text>
+  <text x="632" y="556" fill="#9ca3af" font-size="12">• docs/ (QUICKSTART · MANUAL · TUTORIAL · GITDIAGRAM)</text>
+
+  <line x1="976" y1="410" x2="880" y2="449" stroke="#f5b942" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="880" y1="449" x2="320" y2="449" stroke="#f5b942" stroke-width="1.8" stroke-dasharray="5,4"/>
+</svg>
