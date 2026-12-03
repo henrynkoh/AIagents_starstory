@@ -38,6 +38,18 @@ export const SWARM_AGENTS: SwarmAgent[] = [
   { id: "20", name: "Analytics & Feedback Optimizer", phase: "Optimization", role: "Tracks CTR, retention, and saves; feeds winning patterns back to Agent 01.", eldoId: "analytics_optimizer" },
 ];
 
+export interface EpisodeSlot {
+  id: string;
+  title: string;
+  status: "published" | "ready" | "queued";
+}
+
+export const EPISODE_STORAGE: EpisodeSlot[] = [
+  { id: "EP-001", title: "Intercom Fin ($0.99/Outcome)", status: "ready" },
+  { id: "EP-002", title: "Next AI Swarm Case", status: "queued" },
+  { id: "EP-003", title: "Upcoming Slot", status: "queued" },
+];
+
 export const EP001_CHANNELS: ChannelPreview[] = [
   {
     key: "youtube",

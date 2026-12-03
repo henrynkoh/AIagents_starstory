@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { EP001_CHANNELS, SWARM_AGENTS, SwarmAgent } from "@/data/swarmData";
+import { EP001_CHANNELS, EPISODE_STORAGE, SWARM_AGENTS, SwarmAgent } from "@/data/swarmData";
 
 const PHASES: Array<SwarmAgent["phase"] | "All"> = [
   "All",
@@ -16,6 +16,7 @@ const PHASES: Array<SwarmAgent["phase"] | "All"> = [
 
 export default function SwarmLanding() {
   const [selectedPhase, setSelectedPhase] = useState<SwarmAgent["phase"] | "All">("All");
+  const [selectedEpisode, setSelectedEpisode] = useState<string>(EPISODE_STORAGE[0].id);
   const [selectedChannel, setSelectedChannel] = useState<string>(EP001_CHANNELS[0].key);
   const [copiedDigest, setCopiedDigest] = useState(false);
 
@@ -77,7 +78,15 @@ export default function SwarmLanding() {
           using <strong style={{ color: "var(--gold-soft)" }}>CONNECT AI Browser (ELDO)</strong>.
         </p>
 
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginBottom: "40px" }}>
+        <div
+          style={{
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
+            gap: "12px",
+            marginBottom: "40px",
+          }}
+        >
           <a
             href="https://github.com/henrynkoh/AIagents_starstory"
             target="_blank"
@@ -102,6 +111,68 @@ export default function SwarmLanding() {
           >
             Open Live Gitingest
           </a>
+
+          {/* Episode Storage Box in a row next to Open Live Gitingest */}
+          <div
+            className="glass-card"
+            aria-label="Episode Storage Box"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              flexWrap: "wrap",
+              gap: "8px",
+              padding: "6px 12px",
+              borderRadius: "12px",
+              borderColor: "rgba(245, 185, 66, 0.45)",
+              background: "rgba(23, 28, 43, 0.9)",
+            }}
+          >
+            <span
+              style={{
+                fontSize: "11px",
+                fontWeight: 700,
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                color: "var(--gold)",
+                marginRight: "2px",
+              }}
+            >
+              Episodes:
+            </span>
+            {EPISODE_STORAGE.map((ep) => {
+              const isSelected = selectedEpisode === ep.id;
+              return (
+                <button
+                  key={ep.id}
+                  type="button"
+                  title={`${ep.id}: ${ep.title} (${ep.status})`}
+                  onClick={() => {
+                    setSelectedEpisode(ep.id);
+                    document.getElementById("episode-studio")?.scrollIntoView({ behavior: "smooth" });
+                  }}
+                  style={{
+                    padding: "5px 10px",
+                    borderRadius: "8px",
+                    fontSize: "12px",
+                    fontWeight: 700,
+                    cursor: "pointer",
+                    border: isSelected
+                      ? "1px solid var(--gold)"
+                      : "1px solid var(--border)",
+                    background: isSelected
+                      ? "rgba(245, 185, 66, 0.18)"
+                      : "rgba(17, 21, 32, 0.9)",
+                    color:
+                      ep.status === "ready"
+                        ? "var(--gold-soft)"
+                        : "var(--muted)",
+                  }}
+                >
+                  {ep.id}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {/* KPI Strip */}
@@ -266,7 +337,7 @@ export default function SwarmLanding() {
       </section>
 
       {/* EP-001 Interactive Multi-Channel Studio */}
-      <section className="container">
+      <section id="episode-studio" className="container">
         <h2 style={{ fontSize: "1.75rem", fontWeight: 800, marginBottom: "8px" }}>
           EP-001 Studio: Intercom Fin (~$100M ARR at $0.99/Outcome)
         </h2>
