@@ -41,14 +41,11 @@ export const SWARM_AGENTS: SwarmAgent[] = [
 export interface EpisodeSlot {
   id: string;
   title: string;
-  status: "published" | "ready" | "queued";
+  subtitle: string;
+  auditScore: string;
+  status: "stored" | "ready" | "queued";
+  channels: ChannelPreview[];
 }
-
-export const EPISODE_STORAGE: EpisodeSlot[] = [
-  { id: "EP-001", title: "Intercom Fin ($0.99/Outcome)", status: "ready" },
-  { id: "EP-002", title: "Next AI Swarm Case", status: "queued" },
-  { id: "EP-003", title: "Upcoming Slot", status: "queued" },
-];
 
 export const EP001_CHANNELS: ChannelPreview[] = [
   {
@@ -85,5 +82,70 @@ export const EP001_CHANNELS: ChannelPreview[] = [
     format: "FB · IG · Threads · Blogs · WP · Newsletter · Email",
     headline: "Copy Intercom's 4-Stage AI Agent Workflow This Weekend",
     snippet: "Full promotional suite ready for Facebook, Instagram, Threads, Blogger, Naver Blog, Tistory, WordPress, Newsletter, Email, and WhatsApp.",
+  },
+];
+
+export const EP002_CHANNELS: ChannelPreview[] = [
+  {
+    key: "youtube",
+    label: "YouTube Long + Shorts",
+    format: "8–11 Min Script + 2 Shorts",
+    headline: "How Klarna Saved $59M With AI Agents (And Why They Brought Humans Back)",
+    snippet: "Cold Hook (0:00–0:15): In 30 days, Klarna's AI handled 2.3M chats (700 FTEs), cut wait times from 11 min to <2 min, and scaled toward $59M savings—then they brought humans back.",
+  },
+  {
+    key: "blogs",
+    label: "Google / Naver / Tistory",
+    format: "EN + KR Deep-Dive Blogs",
+    headline: "AI 에이전트로 고객응대 80% 자동화·연 5,900만 달러 절감한 클라나(Klarna)",
+    snippet: "다국어 의도 분류 → 정책/분쟁 조회 → 결제 API 실행 → 품질/감정 게이트 4단계와 건당 비용 40% 절감($0.32→$0.19) 및 80/20 하이브리드 전략.",
+  },
+  {
+    key: "community",
+    label: "Naver Band & Facebook",
+    format: "Community Discussion + Poll",
+    headline: "Would you trust AI with 80% of your customer chats if it cut cost by 40%?",
+    snippet: "2.3M Month-1 chats + $0.19/tx unit economics + discussion prompt on balancing 80% AI speed with 20% human escalation.",
+  },
+  {
+    key: "social",
+    label: "Threads & Instagram",
+    format: "5-Post Thread + 9-Slide Carousel",
+    headline: "Don't automate 100% of support. Automate 80%.",
+    snippet: "Slide 1: $59M Saved -> Why Humans Came Back | Slide 4: $0.32 -> $0.19 (-40%) | Slide 6: The 80/20 Human Escape Hatch Rule.",
+  },
+  {
+    key: "ads",
+    label: "9 Platform Ads + WhatsApp",
+    format: "FB · IG · Threads · Blogs · WP · Newsletter · Email",
+    headline: "Copy Klarna's 80/20 AI + Human Escalation Rule",
+    snippet: "Complete promotional ad suite for Facebook, Instagram, Threads, Blogger, Naver Blog, Tistory, WordPress, Newsletter, Email, and WhatsApp.",
+  },
+];
+
+export const EPISODE_STORAGE: EpisodeSlot[] = [
+  {
+    id: "EP-001",
+    title: "Intercom Fin (~$100M ARR at $0.99/Outcome)",
+    subtitle: "Stored in Archive · 10 Channels + 9 Ads Verified",
+    auditScore: "91 / 100 PASS",
+    status: "stored",
+    channels: EP001_CHANNELS,
+  },
+  {
+    id: "EP-002",
+    title: "Klarna AI Swarm ($59M Saved · 80/20 Human Rule)",
+    subtitle: "Active Release · 10 Channels + 9 Ads Verified",
+    auditScore: "93 / 100 PASS",
+    status: "ready",
+    channels: EP002_CHANNELS,
+  },
+  {
+    id: "EP-003",
+    title: "Upcoming AI Swarm Case (Queue)",
+    subtitle: "Scaffold ready via swarm_orchestrator.py init --id EP-003",
+    auditScore: "Pending",
+    status: "queued",
+    channels: EP002_CHANNELS,
   },
 ];

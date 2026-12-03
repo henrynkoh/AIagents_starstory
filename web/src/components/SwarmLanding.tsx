@@ -16,7 +16,7 @@ const PHASES: Array<SwarmAgent["phase"] | "All"> = [
 
 export default function SwarmLanding() {
   const [selectedPhase, setSelectedPhase] = useState<SwarmAgent["phase"] | "All">("All");
-  const [selectedEpisode, setSelectedEpisode] = useState<string>(EPISODE_STORAGE[0].id);
+  const [selectedEpisode, setSelectedEpisode] = useState<string>("EP-002");
   const [selectedChannel, setSelectedChannel] = useState<string>(EP001_CHANNELS[0].key);
   const [copiedDigest, setCopiedDigest] = useState(false);
 
@@ -25,8 +25,10 @@ export default function SwarmLanding() {
       ? SWARM_AGENTS
       : SWARM_AGENTS.filter((agent) => agent.phase === selectedPhase);
 
+  const activeEpisode =
+    EPISODE_STORAGE.find((ep) => ep.id === selectedEpisode) ?? EPISODE_STORAGE[0];
   const activeChannel =
-    EP001_CHANNELS.find((c) => c.key === selectedChannel) ?? EP001_CHANNELS[0];
+    activeEpisode.channels.find((c) => c.key === selectedChannel) ?? activeEpisode.channels[0];
 
   const handleCopyDigestCmd = () => {
     navigator.clipboard?.writeText("https://gitingest.com/henrynkoh/AIagents_starstory");
@@ -163,12 +165,14 @@ export default function SwarmLanding() {
                       ? "rgba(245, 185, 66, 0.18)"
                       : "rgba(17, 21, 32, 0.9)",
                     color:
-                      ep.status === "ready"
+                      ep.status === "stored"
+                        ? "var(--emerald)"
+                        : ep.status === "ready"
                         ? "var(--gold-soft)"
                         : "var(--muted)",
                   }}
                 >
-                  {ep.id}
+                  {ep.id} {ep.status === "stored" ? "✓" : ep.status === "ready" ? "●" : ""}
                 </button>
               );
             })}
@@ -336,17 +340,17 @@ export default function SwarmLanding() {
         </div>
       </section>
 
-      {/* EP-001 Interactive Multi-Channel Studio */}
+      {/* Interactive Multi-Channel Studio (Stored EP-001 & New EP-002) */}
       <section id="episode-studio" className="container">
         <h2 style={{ fontSize: "1.75rem", fontWeight: 800, marginBottom: "8px" }}>
-          EP-001 Studio: Intercom Fin (~$100M ARR at $0.99/Outcome)
+          {activeEpisode.id} Studio: {activeEpisode.title}
         </h2>
         <p style={{ color: "var(--muted)", marginBottom: "18px" }}>
-          One verified source of truth adapted identically across every channel and ad format.
+          {activeEpisode.subtitle} · Red-Team Gate: <strong style={{ color: "var(--emerald)" }}>{activeEpisode.auditScore}</strong>
         </p>
 
         <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginBottom: "16px" }}>
-          {EP001_CHANNELS.map((ch) => (
+          {activeEpisode.channels.map((ch) => (
             <button
               key={ch.key}
               type="button"
